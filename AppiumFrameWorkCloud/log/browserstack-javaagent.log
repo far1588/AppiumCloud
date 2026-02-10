@@ -1,0 +1,466 @@
+21:59:43.358 [main] TRACE c.b.config.BrowserStackConfig - isGaugeTestOpsSession called with testObservabilityExplicit: false, framework: null, returning: false
+22:02:25.853 [main] TRACE c.b.config.BrowserStackConfig - isGaugeTestOpsSession called with testObservabilityExplicit: false, framework: null, returning: false
+22:06:48.452 [main] TRACE c.b.config.BrowserStackConfig - isGaugeTestOpsSession called with testObservabilityExplicit: false, framework: null, returning: false
+22:09:14.996 [main] TRACE c.b.config.BrowserStackConfig - isGaugeTestOpsSession called with testObservabilityExplicit: false, framework: null, returning: false
+22:10:57.293 [main] TRACE c.b.config.BrowserStackConfig - isGaugeTestOpsSession called with testObservabilityExplicit: false, framework: null, returning: false
+22:11:15.984 [main] TRACE c.b.config.BrowserStackConfig - isGaugeTestOpsSession called with testObservabilityExplicit: false, framework: null, returning: false
+22:12:46.360 [main] TRACE c.b.config.BrowserStackConfig - isGaugeTestOpsSession called with testObservabilityExplicit: false, framework: null, returning: false
+22:14:51.591 [main] TRACE c.b.config.BrowserStackConfig - isGaugeTestOpsSession called with testObservabilityExplicit: false, framework: null, returning: false
+22:15:06.373 [main] TRACE c.b.config.BrowserStackConfig - isGaugeTestOpsSession called with testObservabilityExplicit: false, framework: null, returning: false
+22:16:18.679 [main] TRACE c.b.config.BrowserStackConfig - isGaugeTestOpsSession called with testObservabilityExplicit: false, framework: null, returning: false
+22:18:46.322 [main] TRACE c.b.config.BrowserStackConfig - isGaugeTestOpsSession called with testObservabilityExplicit: false, framework: null, returning: false
+22:20:07.832 [main] TRACE c.b.config.BrowserStackConfig - isGaugeTestOpsSession called with testObservabilityExplicit: false, framework: null, returning: false
+22:23:18.023 [main] TRACE c.b.config.BrowserStackConfig - isGaugeTestOpsSession called with testObservabilityExplicit: false, framework: null, returning: false
+22:30:40.955 [main] TRACE c.b.config.BrowserStackConfig - isGaugeTestOpsSession called with testObservabilityExplicit: false, framework: null, returning: false
+22:37:40.758 [main] TRACE c.b.config.BrowserStackConfig - isGaugeTestOpsSession called with testObservabilityExplicit: false, framework: null, returning: false
+22:45:51.188 [main] DEBUG c.browserstack.BrowserStackJavaAgent - Extracted CLI argument from system : null
+22:45:51.195 [main] INFO  c.browserstack.BrowserStackJavaAgent - Selenium version detected - 4.40.0
+22:45:51.196 [main] INFO  c.browserstack.BrowserStackJavaAgent - Appium version detected - 10.0.0
+22:45:51.348 [main] DEBUG c.b.config.BrowserStackConfig - Cli Config passed - {basedir=C\:\\Users\\User\\Downloads\\eclipse-java-2024-06-R-win32-x86_64\\eclipse\\Appium\\AppiumFrameWorkCloud, localrepository=C\:\\Users\\User\\.m2\\repository}
+22:45:51.351 [main] INFO  c.b.config.BrowserStackConfig - Detected Framework testng
+22:45:51.359 [main] INFO  c.b.config.BrowserStackConfig - Setting value of testReporting as specified in your browserstack.yml to true
+22:45:51.767 [main] INFO  c.browserstack.BrowserStackJavaAgent - Using app: [-bs://1016cd2423ead38d02c9e11c901c88bfb8292b40]
+22:45:51.768 [main] INFO  c.browserstack.BrowserStackJavaAgent - Framework set to testng
+22:45:51.774 [main] INFO  c.browserstack.BrowserStackJavaAgent - SDK run started with id: f7103651-3e96-4982-adc4-46e90270979a
+22:45:51.774 [main] INFO  c.b.config.BrowserStackConfig - INFO
+22:45:51.798 [main] DEBUG com.browserstack.v2.SdkCliUtils - File C:\Users\User\.browserstack already exist
+22:45:51.800 [main] DEBUG com.browserstack.v2.SdkCliUtils - getExistingCliPath: no binary found
+22:45:51.801 [main] DEBUG com.browserstack.v2.SdkCliUtils - Current CLI Path Found: 
+22:45:51.801 [main] DEBUG com.browserstack.v2.SdkCliUtils - Adding sdk_framework parameter: testng
+22:45:52.605 [main] INFO  com.browserstack.v2.SdkCliUtils - CLI update check successful. Status: 200
+22:45:52.611 [main] DEBUG com.browserstack.v2.SdkCliUtils - Need to update binary, current binary version: 0
+22:45:52.611 [main] DEBUG com.browserstack.v2.SdkCliUtils - Downloading SDK binary from: https://sdk-assets.browserstack.com/binary-win-x64-1.21.0.zip
+22:45:56.584 [main] DEBUG com.browserstack.v2.SdkCliUtils - Files successfully extracted to: C:\Users\User\.browserstack\cli
+22:45:56.590 [main] DEBUG com.browserstack.v2.SdkCliUtils - Resolved binary path: C:\Users\User\.browserstack\cli\binary-win-x64.exe
+22:45:56.619 [main] DEBUG com.browserstack.v2.SdkCLI - startMain: main-process starting
+22:45:56.621 [main] INFO  com.browserstack.v2.SdkCLI - spawning command='C:\Users\User\.browserstack\cli\binary-win-x64.exe' 'sdk' 'tcp'
+22:45:59.177 [ForkJoinPool.commonPool-worker-1] INFO  com.browserstack.v2.SdkCLI - loadCLIParams: start binSessionId=10c0b533-fd8b-4766-882c-6e35341243d7 listenAddress=127.0.0.1:5400
+22:45:59.177 [main] DEBUG com.browserstack.v2.SdkCLI - startMain: main-process started
+22:45:59.177 [main] DEBUG com.browserstack.v2.SdkCLI - startMain: main-process connecting {id=10c0b533-fd8b-4766-882c-6e35341243d7, port=5400, listen=127.0.0.1:5400}
+22:45:59.210 [main] DEBUG com.browserstack.v2.SdkCliUtils - File C:\Users\User\.browserstack already exist
+22:45:59.318 [main] DEBUG com.browserstack.v2.SdkCLI - detected testngVersion: 7.11.0
+22:46:11.864 [main] DEBUG com.browserstack.v2.SdkCLI - start-bin-session=bin_session_id: "10c0b533-fd8b-4766-882c-6e35341243d7"
+config: "{\"userName\":\"sanban_aS5wxE\",\"accessKey\":\"pYF7GJbcs3JzxYTbPgXs\",\"projectName\":\"BrowserStack Sample\",\"buildName\":\"browserstack build\",\"buildIdentifier\":\"#1\",\"app\":\"bs://1016cd2423ead38d02c9e11c901c88bfb8292b40\",\"platforms\":[{\"deviceName\":\"Samsung Galaxy S22 Ultra\",\"platformVersion\":\"12.0\",\"platformName\":\"android\"},{\"deviceName\":\"Samsung Galaxy S21\",\"platformVersion\":\"11.0\",\"platformName\":\"android\"},{\"deviceName\":\"Google Pixel 6 Pro\",\"platformVersion\":\"12.0\",\"platformName\":\"android\"}],\"parallelsPerPlatform\":2,\"source\":\"java:appium-eclipse:v1.0.10\",\"browserstackLocal\":true,\"debug\":false,\"networkLogs\":false,\"consoleLogs\":\"errors\",\"testObservability\":true,\"accessibility\":false,\"browserstackAutomation\":true,\"selfHeal\":false,\"disableAutoCaptureLogs\":false,\"testhub\":true,\"additionalPlatforms\":[],\"additionalParams\":{},\"testContextOptions\":{\"skipSessionStatus\":false,\"skipSessionName\":false},\"logDir\":\"C:\\\\Users\\\\User\\\\Downloads\\\\eclipse-java-2024-06-R-win32-x86_64\\\\eclipse\\\\Appium\\\\AppiumFrameWorkCloud\\\\log\",\"browserStackLocalOptions\":{\"localIdentifier\":\"Jan_20_2245_TYSS-Masiha_wcx4\",\"key\":\"pYF7GJbcs3JzxYTbPgXs\",\"skipBinaryInitialisation\":false},\"testOrchestrationOptions\":{\"retryTestsOnFailure\":{},\"abortBuildOnFailure\":{}},\"apis\":{\"automate\":{\"hub\":\"https://hub.browserstack.com\",\"cdp\":\"https://cdp.browserstack.com\",\"api\":\"https://api.browserstack.com\",\"upload\":\"https://api-cloud.browserstack.com\"},\"appAutomate\":{\"hub\":\"https://hub.browserstack.com\",\"api\":\"https://api.browserstack.com\",\"upload\":\"https://api-cloud.browserstack.com\"},\"percy\":{\"api\":\"https://api.browserstack.com\"},\"turboScale\":{\"api\":\"https://grid.browserstack.com\"},\"accessibility\":{\"api\":\"https://accessibility.browserstack.com\"},\"appAccessibility\":{\"api\":\"https://app-accessibility.browserstack.com\"},\"observability\":{\"api\":\"https://collector-observability.browserstack.com\",\"upload\":\"https://upload-observability.browserstack.com\"},\"configServer\":{\"api\":\"https://sdk.browserstack.com\"},\"edsInstrumentation\":{\"api\":\"https://eds.browserstack.com\"},\"tcg\":{\"api\":\"https://tcg.browserstack.com\"}},\"hubUrl\":\"https://hub.browserstack.com/wd/hub\",\"proxySettings\":{}}"
+testhub {
+  jwt: "eyJhbGciOiJSUzI1NiJ9.eyJleHAiOiIxNzY4OTQwMTYwIiwiaXNzIjoid3d3LmJyb3dzZXJzdGFjay5jb20iLCJzdWIiOjEwNTgyNTU2LCJzY29wZSI6eyJwcm9kdWN0Ijoic2RrIiwidXNlcl9hY2Nlc3MiOnsidGVzdF9vYnNlcnZhYmlsaXR5IjoxLCJhdXRvbWF0ZSI6MSwiYXBwX2F1dG9tYXRlIjoxLCJwZXJjeSI6MSwiYXBwX3BlcmN5IjoxLCJhY2Nlc3NpYmlsaXR5X3Rlc3RpbmciOjEsImFwcF9hY2Nlc3NpYmlsaXR5X3Rlc3RpbmciOjEsImF1dG9tYXRlX3R1cmJvc2NhbGUiOjEsImxvd19jb2RlX2F1dG9tYXRpb24iOjF9LCJpYWFtX3JvbGUiOiJvd25lciJ9LCJncm91cF9pZCI6MTA0OTY5ODYsInRlYW1faWQiOm51bGwsInVkYWNfYWNjZXNzIjoiZ2xvYmFsIn0.Gm_Vlx1p7ESnl9MhjLuQexU63RTAHuJ_nqDLeck0PhjkCo1FikqB8ZPXgYeMBD3DjAAmFm4_IpWlWClI-NWQk6-ug_wLIM2AnD-4lF8B222s_8ioj9tduzxdbpPsk3bCqHHTq5VD3eIEA3HlhTIMn_LHUfOIZ4yFLoJfwym_SUWzAPRk_7SW9wojrDwxtzMr4hYmM5QVZmP22X7EzSBuYGP9KBgnGubvtAA6czmi3kAkSYZQEeKiSb0c-mRAgE0XXdR77v5nb8WOxDHV0COPuXpusakSBNI9BeC0KGhC62R5-mgeBnx6AceJV7WHJ7AIf1s0Dj3aEdhPIeKaMLnFLw"
+  build_hashed_id: "qsyzxxczolsbsktuf5mko9hm8qxwngqdz3jr9eby"
+  testhub_events: true
+}
+observability {
+  success: true
+}
+percy {
+  5: "app"
+}
+session_framework: "basedir=C\\:\\\\Users\\\\User\\\\Downloads\\\\eclipse-java-2024-06-R-win32-x86_64\\\\eclipse\\\\Appium\\\\AppiumFrameWorkCloud,localrepository=C\\:\\\\Users\\\\User\\\\.m2\\\\repository"
+8: "selenium"
+
+22:46:11.881 [main] DEBUG com.browserstack.v2.SdkCLI - BROWSERSTACK_TESTHUB_UUID : qsyzxxczolsbsktuf5mko9hm8qxwngqdz3jr9eby
+22:46:11.883 [main] DEBUG com.browserstack.v2.SdkCLI - startChild: child-process connecting
+22:46:11.916 [main] DEBUG com.browserstack.v2.SdkCLI - connect-bin-session=bin_session_id: "10c0b533-fd8b-4766-882c-6e35341243d7"
+config: "{\"userName\":\"sanban_aS5wxE\",\"accessKey\":\"pYF7GJbcs3JzxYTbPgXs\",\"projectName\":\"BrowserStack Sample\",\"buildName\":\"browserstack build\",\"buildIdentifier\":\"#1\",\"app\":\"bs://1016cd2423ead38d02c9e11c901c88bfb8292b40\",\"platforms\":[{\"deviceName\":\"Samsung Galaxy S22 Ultra\",\"platformVersion\":\"12.0\",\"platformName\":\"android\"},{\"deviceName\":\"Samsung Galaxy S21\",\"platformVersion\":\"11.0\",\"platformName\":\"android\"},{\"deviceName\":\"Google Pixel 6 Pro\",\"platformVersion\":\"12.0\",\"platformName\":\"android\"}],\"parallelsPerPlatform\":2,\"source\":\"java:appium-eclipse:v1.0.10\",\"browserstackLocal\":true,\"debug\":false,\"networkLogs\":false,\"consoleLogs\":\"errors\",\"testObservability\":true,\"accessibility\":false,\"browserstackAutomation\":true,\"selfHeal\":false,\"disableAutoCaptureLogs\":false,\"testhub\":true,\"additionalPlatforms\":[],\"additionalParams\":{},\"testContextOptions\":{\"skipSessionStatus\":false,\"skipSessionName\":false},\"logDir\":\"C:\\\\Users\\\\User\\\\Downloads\\\\eclipse-java-2024-06-R-win32-x86_64\\\\eclipse\\\\Appium\\\\AppiumFrameWorkCloud\\\\log\",\"browserStackLocalOptions\":{\"localIdentifier\":\"Jan_20_2245_TYSS-Masiha_wcx4\",\"key\":\"pYF7GJbcs3JzxYTbPgXs\",\"skipBinaryInitialisation\":false},\"testOrchestrationOptions\":{\"retryTestsOnFailure\":{},\"abortBuildOnFailure\":{}},\"apis\":{\"automate\":{\"hub\":\"https://hub.browserstack.com\",\"cdp\":\"https://cdp.browserstack.com\",\"api\":\"https://api.browserstack.com\",\"upload\":\"https://api-cloud.browserstack.com\"},\"appAutomate\":{\"hub\":\"https://hub.browserstack.com\",\"api\":\"https://api.browserstack.com\",\"upload\":\"https://api-cloud.browserstack.com\"},\"percy\":{\"api\":\"https://api.browserstack.com\"},\"turboScale\":{\"api\":\"https://grid.browserstack.com\"},\"accessibility\":{\"api\":\"https://accessibility.browserstack.com\"},\"appAccessibility\":{\"api\":\"https://app-accessibility.browserstack.com\"},\"observability\":{\"api\":\"https://collector-observability.browserstack.com\",\"upload\":\"https://upload-observability.browserstack.com\"},\"configServer\":{\"api\":\"https://sdk.browserstack.com\"},\"edsInstrumentation\":{\"api\":\"https://eds.browserstack.com\"},\"tcg\":{\"api\":\"https://tcg.browserstack.com\"}},\"hubUrl\":\"https://hub-aps.browserstack.com/wd/hub\",\"proxySettings\":{}}"
+testhub {
+  jwt: "eyJhbGciOiJSUzI1NiJ9.eyJleHAiOiIxNzY4OTQwMTYwIiwiaXNzIjoid3d3LmJyb3dzZXJzdGFjay5jb20iLCJzdWIiOjEwNTgyNTU2LCJzY29wZSI6eyJwcm9kdWN0Ijoic2RrIiwidXNlcl9hY2Nlc3MiOnsidGVzdF9vYnNlcnZhYmlsaXR5IjoxLCJhdXRvbWF0ZSI6MSwiYXBwX2F1dG9tYXRlIjoxLCJwZXJjeSI6MSwiYXBwX3BlcmN5IjoxLCJhY2Nlc3NpYmlsaXR5X3Rlc3RpbmciOjEsImFwcF9hY2Nlc3NpYmlsaXR5X3Rlc3RpbmciOjEsImF1dG9tYXRlX3R1cmJvc2NhbGUiOjEsImxvd19jb2RlX2F1dG9tYXRpb24iOjF9LCJpYWFtX3JvbGUiOiJvd25lciJ9LCJncm91cF9pZCI6MTA0OTY5ODYsInRlYW1faWQiOm51bGwsInVkYWNfYWNjZXNzIjoiZ2xvYmFsIn0.Gm_Vlx1p7ESnl9MhjLuQexU63RTAHuJ_nqDLeck0PhjkCo1FikqB8ZPXgYeMBD3DjAAmFm4_IpWlWClI-NWQk6-ug_wLIM2AnD-4lF8B222s_8ioj9tduzxdbpPsk3bCqHHTq5VD3eIEA3HlhTIMn_LHUfOIZ4yFLoJfwym_SUWzAPRk_7SW9wojrDwxtzMr4hYmM5QVZmP22X7EzSBuYGP9KBgnGubvtAA6czmi3kAkSYZQEeKiSb0c-mRAgE0XXdR77v5nb8WOxDHV0COPuXpusakSBNI9BeC0KGhC62R5-mgeBnx6AceJV7WHJ7AIf1s0Dj3aEdhPIeKaMLnFLw"
+  build_hashed_id: "qsyzxxczolsbsktuf5mko9hm8qxwngqdz3jr9eby"
+  testhub_events: true
+}
+observability {
+  success: true
+}
+percy {
+  5: "app"
+}
+session_framework: "selenium"
+test_orchestration {
+  retry_tests_on_failure {
+  }
+  abort_build_on_failure {
+  }
+}
+
+22:46:11.919 [main] INFO  com.browserstack.v2.SdkCLI - loadBinResponse: Loading modules as per LoadBinResponse=bin_session_id: "10c0b533-fd8b-4766-882c-6e35341243d7"
+config: "{\"userName\":\"sanban_aS5wxE\",\"accessKey\":\"pYF7GJbcs3JzxYTbPgXs\",\"projectName\":\"BrowserStack Sample\",\"buildName\":\"browserstack build\",\"buildIdentifier\":\"#1\",\"app\":\"bs://1016cd2423ead38d02c9e11c901c88bfb8292b40\",\"platforms\":[{\"deviceName\":\"Samsung Galaxy S22 Ultra\",\"platformVersion\":\"12.0\",\"platformName\":\"android\"},{\"deviceName\":\"Samsung Galaxy S21\",\"platformVersion\":\"11.0\",\"platformName\":\"android\"},{\"deviceName\":\"Google Pixel 6 Pro\",\"platformVersion\":\"12.0\",\"platformName\":\"android\"}],\"parallelsPerPlatform\":2,\"source\":\"java:appium-eclipse:v1.0.10\",\"browserstackLocal\":true,\"debug\":false,\"networkLogs\":false,\"consoleLogs\":\"errors\",\"testObservability\":true,\"accessibility\":false,\"browserstackAutomation\":true,\"selfHeal\":false,\"disableAutoCaptureLogs\":false,\"testhub\":true,\"additionalPlatforms\":[],\"additionalParams\":{},\"testContextOptions\":{\"skipSessionStatus\":false,\"skipSessionName\":false},\"logDir\":\"C:\\\\Users\\\\User\\\\Downloads\\\\eclipse-java-2024-06-R-win32-x86_64\\\\eclipse\\\\Appium\\\\AppiumFrameWorkCloud\\\\log\",\"browserStackLocalOptions\":{\"localIdentifier\":\"Jan_20_2245_TYSS-Masiha_wcx4\",\"key\":\"pYF7GJbcs3JzxYTbPgXs\",\"skipBinaryInitialisation\":false},\"testOrchestrationOptions\":{\"retryTestsOnFailure\":{},\"abortBuildOnFailure\":{}},\"apis\":{\"automate\":{\"hub\":\"https://hub.browserstack.com\",\"cdp\":\"https://cdp.browserstack.com\",\"api\":\"https://api.browserstack.com\",\"upload\":\"https://api-cloud.browserstack.com\"},\"appAutomate\":{\"hub\":\"https://hub.browserstack.com\",\"api\":\"https://api.browserstack.com\",\"upload\":\"https://api-cloud.browserstack.com\"},\"percy\":{\"api\":\"https://api.browserstack.com\"},\"turboScale\":{\"api\":\"https://grid.browserstack.com\"},\"accessibility\":{\"api\":\"https://accessibility.browserstack.com\"},\"appAccessibility\":{\"api\":\"https://app-accessibility.browserstack.com\"},\"observability\":{\"api\":\"https://collector-observability.browserstack.com\",\"upload\":\"https://upload-observability.browserstack.com\"},\"configServer\":{\"api\":\"https://sdk.browserstack.com\"},\"edsInstrumentation\":{\"api\":\"https://eds.browserstack.com\"},\"tcg\":{\"api\":\"https://tcg.browserstack.com\"}},\"hubUrl\":\"https://hub-aps.browserstack.com/wd/hub\",\"proxySettings\":{}}"
+testhub {
+  jwt: "eyJhbGciOiJSUzI1NiJ9.eyJleHAiOiIxNzY4OTQwMTYwIiwiaXNzIjoid3d3LmJyb3dzZXJzdGFjay5jb20iLCJzdWIiOjEwNTgyNTU2LCJzY29wZSI6eyJwcm9kdWN0Ijoic2RrIiwidXNlcl9hY2Nlc3MiOnsidGVzdF9vYnNlcnZhYmlsaXR5IjoxLCJhdXRvbWF0ZSI6MSwiYXBwX2F1dG9tYXRlIjoxLCJwZXJjeSI6MSwiYXBwX3BlcmN5IjoxLCJhY2Nlc3NpYmlsaXR5X3Rlc3RpbmciOjEsImFwcF9hY2Nlc3NpYmlsaXR5X3Rlc3RpbmciOjEsImF1dG9tYXRlX3R1cmJvc2NhbGUiOjEsImxvd19jb2RlX2F1dG9tYXRpb24iOjF9LCJpYWFtX3JvbGUiOiJvd25lciJ9LCJncm91cF9pZCI6MTA0OTY5ODYsInRlYW1faWQiOm51bGwsInVkYWNfYWNjZXNzIjoiZ2xvYmFsIn0.Gm_Vlx1p7ESnl9MhjLuQexU63RTAHuJ_nqDLeck0PhjkCo1FikqB8ZPXgYeMBD3DjAAmFm4_IpWlWClI-NWQk6-ug_wLIM2AnD-4lF8B222s_8ioj9tduzxdbpPsk3bCqHHTq5VD3eIEA3HlhTIMn_LHUfOIZ4yFLoJfwym_SUWzAPRk_7SW9wojrDwxtzMr4hYmM5QVZmP22X7EzSBuYGP9KBgnGubvtAA6czmi3kAkSYZQEeKiSb0c-mRAgE0XXdR77v5nb8WOxDHV0COPuXpusakSBNI9BeC0KGhC62R5-mgeBnx6AceJV7WHJ7AIf1s0Dj3aEdhPIeKaMLnFLw"
+  build_hashed_id: "qsyzxxczolsbsktuf5mko9hm8qxwngqdz3jr9eby"
+  testhub_events: true
+}
+observability {
+  success: true
+}
+percy {
+  5: "app"
+}
+session_framework: "selenium"
+test_orchestration {
+  retry_tests_on_failure {
+  }
+  abort_build_on_failure {
+  }
+}
+
+22:46:11.941 [main] DEBUG com.browserstack.v2.SdkCLI - loadBinResponse: configured module=WebdriverModule & 10c0b533-fd8b-4766-882c-6e35341243d7
+22:46:11.941 [main] DEBUG com.browserstack.v2.SdkCLI - loadBinResponse: configured module=ObservabilityModule & 10c0b533-fd8b-4766-882c-6e35341243d7
+22:46:11.942 [main] DEBUG com.browserstack.v2.SdkCLI - loadBinResponse: configured module=PlaywrightModule & 10c0b533-fd8b-4766-882c-6e35341243d7
+22:46:11.942 [main] DEBUG com.browserstack.v2.SdkCLI - loadBinResponse: configured module=TestHubModule & 10c0b533-fd8b-4766-882c-6e35341243d7
+22:46:11.948 [main] INFO  com.browserstack.v2.SdkCLI - startChild: child-process connected
+22:46:11.952 [main] INFO  com.browserstack.v2.SdkCLI - startMain: main-process connected
+22:46:20.004 [main] INFO  c.browserstack.BrowserStackJavaAgent - Project and debug logs are captured by default. To disable, set disableAutoCaptureLogs: true in config.
+22:46:20.016 [main] INFO  com.browserstack.testOps.Listener - onStart: CLI is active
+22:46:20.018 [main] INFO  c.browserstack.BrowserStackJavaAgent - Set parallel execution properties for parallelsPerPlatform: 2
+22:46:20.885 [main] DEBUG com.browserstack.v2.SdkCLI - Setting up testng framework
+22:46:20.887 [main] DEBUG com.browserstack.v2.SdkCLI - Setting up Selenium Framework
+22:46:21.516 [main] INFO  com.browserstack.testOps.Listener - logCreated: CLI is active
+22:46:21.517 [main] INFO  com.browserstack.testOps.Listener - logCreated: CLI is active
+22:46:21.526 [main] INFO  com.browserstack.testOps.Listener - logCreated: CLI is active
+22:46:21.526 [main] INFO  com.browserstack.testOps.Listener - logCreated: CLI is active
+22:46:21.526 [main] INFO  com.browserstack.testOps.Listener - logCreated: CLI is active
+22:46:21.552 [main] INFO  com.browserstack.testOps.Listener - logCreated: CLI is active
+22:46:21.552 [main] INFO  com.browserstack.testOps.Listener - logCreated: CLI is active
+22:46:21.552 [main] INFO  com.browserstack.testOps.Listener - logCreated: CLI is active
+22:46:21.552 [main] INFO  com.browserstack.testOps.Listener - logCreated: CLI is active
+22:46:21.552 [main] INFO  com.browserstack.testOps.Listener - logCreated: CLI is active
+22:46:21.569 [main] INFO  com.browserstack.testOps.Listener - logCreated: CLI is active
+22:46:21.570 [main] INFO  com.browserstack.testOps.Listener - logCreated: CLI is active
+22:46:21.570 [main] INFO  com.browserstack.testOps.Listener - logCreated: CLI is active
+22:46:21.570 [main] INFO  com.browserstack.testOps.Listener - logCreated: CLI is active
+22:46:21.570 [main] INFO  com.browserstack.testOps.Listener - logCreated: CLI is active
+22:46:21.620 [TestNG-tests-1] INFO  c.b.v2.framework.TestNgFramework - trackTestNgTest: saved instance contextId=-1083359099 target=Test-0@0 instances=[34, -1083357175, 36, -1083359099]
+22:46:21.620 [TestNG-tests-2] INFO  c.b.v2.framework.TestNgFramework - trackTestNgTest: saved instance contextId=-1083358137 target=Test-1@1 instances=[34, 35, -1083357175, 36, -1083359099, -1083358137]
+22:46:21.620 [TestNG-tests-3] INFO  c.b.v2.framework.TestNgFramework - trackTestNgTest: saved instance contextId=-1083357175 target=Test-2@2 instances=[34, -1083357175, 36, -1083359099]
+22:46:21.620 [TestNG-tests-1] INFO  c.b.v2.framework.TestNgFramework - trackEvent: found instance, testFrameworkState=TestFrameworkState.INIT_TEST hookState=HookState.PRE instance=-1083359099
+22:46:21.620 [TestNG-tests-3] INFO  c.b.v2.framework.TestNgFramework - trackEvent: found instance, testFrameworkState=TestFrameworkState.INIT_TEST hookState=HookState.PRE instance=-1083357175
+22:46:21.620 [TestNG-tests-2] INFO  c.b.v2.framework.TestNgFramework - trackEvent: found instance, testFrameworkState=TestFrameworkState.INIT_TEST hookState=HookState.PRE instance=-1083358137
+22:46:21.620 [TestNG-tests-1] INFO  c.b.v2.framework.TestNgFramework - trackEvent: loaded instance, testFrameworkState=TestFrameworkState.INIT_TEST hookState=HookState.PRE instance=-1083359099
+22:46:21.620 [TestNG-tests-3] INFO  c.b.v2.framework.TestNgFramework - trackEvent: loaded instance, testFrameworkState=TestFrameworkState.INIT_TEST hookState=HookState.PRE instance=-1083357175
+22:46:21.620 [TestNG-tests-2] INFO  c.b.v2.framework.TestNgFramework - trackEvent: loaded instance, testFrameworkState=TestFrameworkState.INIT_TEST hookState=HookState.PRE instance=-1083358137
+22:46:21.669 [TestNG-test-Test-2-1] INFO  c.b.v2.framework.TestNgFramework - trackEvent: found instance, testFrameworkState=TestFrameworkState.TEST hookState=HookState.PRE instance=-1083357175
+22:46:21.669 [TestNG-test-Test-1-1] INFO  c.b.v2.framework.TestNgFramework - trackEvent: found instance, testFrameworkState=TestFrameworkState.TEST hookState=HookState.PRE instance=-1083358137
+22:46:21.669 [TestNG-test-Test-0-1] INFO  c.b.v2.framework.TestNgFramework - trackEvent: found instance, testFrameworkState=TestFrameworkState.TEST hookState=HookState.PRE instance=-1083359099
+22:46:21.673 [TestNG-test-Test-1-1] DEBUG c.browserstack.utils.UtilityMethods - [findFileMatcher] Current Path is :: C:\Users\User\Downloads\eclipse-java-2024-06-R-win32-x86_64\eclipse\Appium\AppiumFrameWorkCloud, TestClass :: org\MFAcademy\eCommerce_01
+22:46:21.673 [TestNG-test-Test-0-1] DEBUG c.browserstack.utils.UtilityMethods - [findFileMatcher] Current Path is :: C:\Users\User\Downloads\eclipse-java-2024-06-R-win32-x86_64\eclipse\Appium\AppiumFrameWorkCloud, TestClass :: org\MFAcademy\eCommerce_01
+22:46:21.673 [TestNG-test-Test-2-1] DEBUG c.browserstack.utils.UtilityMethods - [findFileMatcher] Current Path is :: C:\Users\User\Downloads\eclipse-java-2024-06-R-win32-x86_64\eclipse\Appium\AppiumFrameWorkCloud, TestClass :: org\MFAcademy\eCommerce_01
+22:46:21.762 [TestNG-test-Test-1-1] INFO  c.b.v2.framework.TestNgFramework - trackEvent: loaded initial test data to instance, testFrameworkState=TestFrameworkState.TEST hookState=HookState.PRE instance=-1083358137 instanceThreadId=37 testResult=Test-1 testData={test_uuid=4d5cca39-e37b-4569-bbd0-69db83d50fd9, test_file_path=src\test\java\org\MFAcademy\eCommerce_01.java, test_scope=Suite.org.MFAcademy.eCommerce_01, test_meta={}, test_scopes=[Suite, org.MFAcademy.eCommerce_01], test_code=public void org.MFAcademy.eCommerce_01.FillForm_ErrorValidation() throws java.lang.InterruptedException, test_session_name=org.MFAcademy.eCommerce_01-FillForm_ErrorValidation, test_name=FillForm_ErrorValidation, test_tags=[Smoke], custom_metadata={}, test_id=Test-1@1, test_location=src\test\java\org\MFAcademy\eCommerce_01.java}
+22:46:21.764 [TestNG-test-Test-1-1] INFO  c.b.v2.module.WebdriverModule - onBeforeTest: event=com.browserstack.v2.eventBus.Event@4bf26859
+22:46:21.764 [TestNG-test-Test-0-1] INFO  c.b.v2.framework.TestNgFramework - trackEvent: loaded initial test data to instance, testFrameworkState=TestFrameworkState.TEST hookState=HookState.PRE instance=-1083359099 instanceThreadId=38 testResult=Test-0 testData={test_uuid=4f6f79cb-23c8-4a7b-bee6-2c0729661649, test_file_path=src\test\java\org\MFAcademy\eCommerce_01.java, test_scope=Suite.org.MFAcademy.eCommerce_01, test_meta={}, test_scopes=[Suite, org.MFAcademy.eCommerce_01], test_code=public void org.MFAcademy.eCommerce_01.FillForm_ErrorValidation() throws java.lang.InterruptedException, test_session_name=org.MFAcademy.eCommerce_01-FillForm_ErrorValidation, test_name=FillForm_ErrorValidation, test_tags=[Smoke], custom_metadata={}, test_id=Test-0@0, test_location=src\test\java\org\MFAcademy\eCommerce_01.java}
+22:46:21.764 [TestNG-test-Test-1-1] INFO  c.b.v2.module.PlaywrightModule - onBeforeTest: event=com.browserstack.v2.eventBus.Event@4bf26859
+22:46:21.764 [TestNG-test-Test-1-1] INFO  c.b.v2.module.TestHubModule - onBeforeTest: event={com.browserstack.v2.eventBus.Event@4bf26859}
+22:46:21.764 [TestNG-test-Test-0-1] INFO  c.b.v2.module.WebdriverModule - onBeforeTest: event=com.browserstack.v2.eventBus.Event@eeccf57
+22:46:21.764 [TestNG-test-Test-1-1] INFO  c.b.v2.module.TestHubModule - onBeforeTest: No automation instance found, skipping sending test session event
+22:46:21.764 [TestNG-test-Test-0-1] INFO  c.b.v2.module.PlaywrightModule - onBeforeTest: event=com.browserstack.v2.eventBus.Event@eeccf57
+22:46:21.764 [TestNG-test-Test-0-1] INFO  c.b.v2.module.TestHubModule - onBeforeTest: event={com.browserstack.v2.eventBus.Event@eeccf57}
+22:46:21.764 [TestNG-test-Test-0-1] INFO  c.b.v2.module.TestHubModule - onBeforeTest: No automation instance found, skipping sending test session event
+22:46:21.765 [TestNG-test-Test-2-1] INFO  c.b.v2.framework.TestNgFramework - trackEvent: loaded initial test data to instance, testFrameworkState=TestFrameworkState.TEST hookState=HookState.PRE instance=-1083357175 instanceThreadId=39 testResult=Test-2 testData={test_uuid=e06cd920-b7e9-4af1-94a2-da2532c16476, test_file_path=src\test\java\org\MFAcademy\eCommerce_01.java, test_scope=Suite.org.MFAcademy.eCommerce_01, test_meta={}, test_scopes=[Suite, org.MFAcademy.eCommerce_01], test_code=public void org.MFAcademy.eCommerce_01.FillForm_ErrorValidation() throws java.lang.InterruptedException, test_session_name=org.MFAcademy.eCommerce_01-FillForm_ErrorValidation, test_name=FillForm_ErrorValidation, test_tags=[Smoke], custom_metadata={}, test_id=Test-2@2, test_location=src\test\java\org\MFAcademy\eCommerce_01.java}
+22:46:21.766 [TestNG-test-Test-2-1] INFO  c.b.v2.module.WebdriverModule - onBeforeTest: event=com.browserstack.v2.eventBus.Event@47b875df
+22:46:21.766 [TestNG-test-Test-2-1] INFO  c.b.v2.module.PlaywrightModule - onBeforeTest: event=com.browserstack.v2.eventBus.Event@47b875df
+22:46:21.766 [TestNG-test-Test-2-1] INFO  c.b.v2.module.TestHubModule - onBeforeTest: event={com.browserstack.v2.eventBus.Event@47b875df}
+22:46:21.766 [TestNG-test-Test-2-1] INFO  c.b.v2.module.TestHubModule - onBeforeTest: No automation instance found, skipping sending test session event
+22:46:21.804 [TestNG-test-Test-0-1] INFO  c.b.v2.module.TestHubModule - sendTestFrameworkEvent: event=com.browserstack.v2.eventBus.Event@eeccf57, response=success: true
+
+22:46:21.804 [TestNG-test-Test-2-1] INFO  c.b.v2.module.TestHubModule - sendTestFrameworkEvent: event=com.browserstack.v2.eventBus.Event@47b875df, response=success: true
+
+22:46:21.804 [TestNG-test-Test-1-1] INFO  c.b.v2.module.TestHubModule - sendTestFrameworkEvent: event=com.browserstack.v2.eventBus.Event@4bf26859, response=success: true
+
+22:46:21.805 [TestNG-test-Test-2-1] INFO  c.b.v2.module.ObservabilityModule - onBeforeTest: event={instance=com.browserstack.v2.instance.TestFrameworkInstance@1ce3f13e, testFrameworkState=TestFrameworkState.TEST, testInstance=com.browserstack.v2.instance.TestFrameworkInstance@1ce3f13e, hookState=HookState.PRE}
+22:46:21.805 [TestNG-test-Test-1-1] INFO  c.b.v2.module.ObservabilityModule - onBeforeTest: event={instance=com.browserstack.v2.instance.TestFrameworkInstance@6551ceb6, testFrameworkState=TestFrameworkState.TEST, testInstance=com.browserstack.v2.instance.TestFrameworkInstance@6551ceb6, hookState=HookState.PRE}
+22:46:21.805 [TestNG-test-Test-0-1] INFO  c.b.v2.module.ObservabilityModule - onBeforeTest: event={instance=com.browserstack.v2.instance.TestFrameworkInstance@7564c38e, testFrameworkState=TestFrameworkState.TEST, testInstance=com.browserstack.v2.instance.TestFrameworkInstance@7564c38e, hookState=HookState.PRE}
+22:46:21.805 [TestNG-test-Test-2-1] INFO  c.b.v2.module.ObservabilityModule - Automation instance is null
+22:46:21.805 [TestNG-test-Test-1-1] INFO  c.b.v2.module.ObservabilityModule - Automation instance is null
+22:46:21.806 [TestNG-test-Test-0-1] INFO  c.b.v2.module.ObservabilityModule - Automation instance is null
+22:46:24.840 [FillForm_ErrorValidation@0] INFO  c.b.v2.framework.TestNgFramework - trackEvent: found instance, testFrameworkState=TestFrameworkState.LOG_REPORT hookState=HookState.PRE instance=-1083359099
+22:46:24.840 [FillForm_ErrorValidation@1] INFO  c.b.v2.framework.TestNgFramework - trackEvent: found instance, testFrameworkState=TestFrameworkState.LOG_REPORT hookState=HookState.PRE instance=-1083358137
+22:46:24.840 [FillForm_ErrorValidation@2] INFO  c.b.v2.framework.TestNgFramework - trackEvent: found instance, testFrameworkState=TestFrameworkState.LOG_REPORT hookState=HookState.PRE instance=-1083357175
+22:46:24.840 [FillForm_ErrorValidation@0] INFO  c.b.v2.framework.TestNgFramework - trackEvent: found instance, testFrameworkState=TestFrameworkState.LOG_REPORT hookState=HookState.POST instance=-1083359099
+22:46:24.840 [FillForm_ErrorValidation@1] INFO  c.b.v2.framework.TestNgFramework - trackEvent: found instance, testFrameworkState=TestFrameworkState.LOG_REPORT hookState=HookState.POST instance=-1083358137
+22:46:24.840 [FillForm_ErrorValidation@0] INFO  c.b.v2.framework.TestNgFramework - trackEvent: load test results
+22:46:24.840 [FillForm_ErrorValidation@1] INFO  c.b.v2.framework.TestNgFramework - trackEvent: load test results
+22:46:24.840 [FillForm_ErrorValidation@2] INFO  c.b.v2.framework.TestNgFramework - trackEvent: found instance, testFrameworkState=TestFrameworkState.LOG_REPORT hookState=HookState.POST instance=-1083357175
+22:46:24.840 [FillForm_ErrorValidation@2] INFO  c.b.v2.framework.TestNgFramework - trackEvent: load test results
+22:46:24.843 [FillForm_ErrorValidation@0] INFO  c.b.v2.framework.TestNgFramework - trackEvent: found instance, testFrameworkState=TestFrameworkState.TEST hookState=HookState.POST instance=-1083359099
+22:46:24.843 [FillForm_ErrorValidation@1] INFO  c.b.v2.framework.TestNgFramework - trackEvent: found instance, testFrameworkState=TestFrameworkState.TEST hookState=HookState.POST instance=-1083358137
+22:46:24.843 [FillForm_ErrorValidation@2] INFO  c.b.v2.framework.TestNgFramework - trackEvent: found instance, testFrameworkState=TestFrameworkState.TEST hookState=HookState.POST instance=-1083357175
+22:46:24.843 [FillForm_ErrorValidation@0] INFO  c.b.v2.module.WebdriverModule - onAfterTest: event=com.browserstack.v2.eventBus.Event@1ae317f0
+22:46:24.843 [FillForm_ErrorValidation@1] INFO  c.b.v2.module.WebdriverModule - onAfterTest: event=com.browserstack.v2.eventBus.Event@2b7f0465
+22:46:24.843 [FillForm_ErrorValidation@2] INFO  c.b.v2.module.WebdriverModule - onAfterTest: event=com.browserstack.v2.eventBus.Event@16d697de
+22:46:24.859 [FillForm_ErrorValidation@0] INFO  c.b.v2.module.TestHubModule - sendTestFrameworkEvent: event=com.browserstack.v2.eventBus.Event@1ae317f0, response=success: true
+
+22:46:24.859 [FillForm_ErrorValidation@1] INFO  c.b.v2.module.TestHubModule - sendTestFrameworkEvent: event=com.browserstack.v2.eventBus.Event@2b7f0465, response=success: true
+
+22:46:24.859 [FillForm_ErrorValidation@2] INFO  c.b.v2.module.TestHubModule - sendTestFrameworkEvent: event=com.browserstack.v2.eventBus.Event@16d697de, response=success: true
+
+22:46:25.260 [Test-1@1] DEBUG c.browserstack.utils.UtilityMethods - quitWebDriverForCLIFlow: [Instance: 8556:35] Starting single instance quit process
+22:46:25.260 [Test-1@1] DEBUG c.browserstack.utils.UtilityMethods - quitWebDriverForCLIFlow: [Instance: 8556:35] SdkCLI is running, getting tracked instance
+22:46:25.260 [Test-1@1] DEBUG c.browserstack.utils.UtilityMethods - quitWebDriverForCLIFlow: [Instance: 8556:35] AutomationFramework.getTrackedInstance() returned null, no driver to quit
+22:46:25.296 [Test-0@0] DEBUG c.browserstack.utils.UtilityMethods - quitWebDriverForCLIFlow: [Instance: 8556:34] Starting single instance quit process
+22:46:25.296 [Test-0@0] DEBUG c.browserstack.utils.UtilityMethods - quitWebDriverForCLIFlow: [Instance: 8556:34] SdkCLI is running, getting tracked instance
+22:46:25.296 [Test-0@0] DEBUG c.browserstack.utils.UtilityMethods - quitWebDriverForCLIFlow: [Instance: 8556:34] AutomationFramework.getTrackedInstance() returned null, no driver to quit
+22:46:25.395 [Test-2@2] DEBUG c.browserstack.utils.UtilityMethods - quitWebDriverForCLIFlow: [Instance: 8556:36] Starting single instance quit process
+22:46:25.395 [Test-2@2] DEBUG c.browserstack.utils.UtilityMethods - quitWebDriverForCLIFlow: [Instance: 8556:36] SdkCLI is running, getting tracked instance
+22:46:25.395 [Test-2@2] DEBUG c.browserstack.utils.UtilityMethods - quitWebDriverForCLIFlow: [Instance: 8556:36] AutomationFramework.getTrackedInstance() returned null, no driver to quit
+22:46:25.484 [main] INFO  com.browserstack.testOps.Listener - logCreated: CLI is active
+22:46:25.485 [main] INFO  com.browserstack.testOps.Listener - logCreated: CLI is active
+22:46:25.485 [main] INFO  com.browserstack.testOps.Listener - logCreated: CLI is active
+22:46:25.485 [main] INFO  com.browserstack.testOps.Listener - logCreated: CLI is active
+22:46:25.486 [main] INFO  com.browserstack.testOps.Listener - logCreated: CLI is active
+22:46:25.493 [main] INFO  com.browserstack.testOps.Listener - logCreated: CLI is active
+22:46:25.493 [main] INFO  com.browserstack.testOps.Listener - logCreated: CLI is active
+22:46:25.494 [main] INFO  com.browserstack.testOps.Listener - logCreated: CLI is active
+22:46:25.494 [main] INFO  com.browserstack.testOps.Listener - logCreated: CLI is active
+22:46:25.494 [main] INFO  com.browserstack.testOps.Listener - logCreated: CLI is active
+22:46:25.496 [main] INFO  com.browserstack.testOps.Listener - logCreated: CLI is active
+22:46:25.496 [main] INFO  com.browserstack.testOps.Listener - logCreated: CLI is active
+22:46:25.496 [main] INFO  com.browserstack.testOps.Listener - logCreated: CLI is active
+22:46:25.496 [main] INFO  com.browserstack.testOps.Listener - logCreated: CLI is active
+22:46:25.496 [main] INFO  com.browserstack.testOps.Listener - logCreated: CLI is active
+22:46:25.624 [Thread-0] INFO  com.browserstack.testOps.Listener - onComplete: CLI is active
+22:46:25.625 [Thread-0] INFO  com.browserstack.v2.SdkCLI - stop: cli stop triggered
+22:46:30.266 [Thread-0] DEBUG com.browserstack.v2.SdkCLI - stop-bin-session=success: true
+
+22:46:30.303 [Thread-0] INFO  com.browserstack.v2.SdkCLI - stop: shutting down CLI
+22:46:30.840 [Thread-0] DEBUG c.browserstack.utils.UtilityMethods - Browserstack yml path passed - C:\Users\User\Downloads\eclipse-java-2024-06-R-win32-x86_64\eclipse\Appium\AppiumFrameWorkCloud\browserstack.yml
+22:46:32.755 [Thread-0] DEBUG c.browserstack.utils.UtilityMethods - unable to delete debug log: java.nio.file.FileSystemException: C:\Users\User\Downloads\eclipse-java-2024-06-R-win32-x86_64\eclipse\Appium\AppiumFrameWorkCloud\log\browserstack-javaagent.debug.log: The process cannot access the file because it is being used by another process
+	at java.base/sun.nio.fs.WindowsException.translateToIOException(WindowsException.java:92)
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:103)
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:108)
+	at java.base/sun.nio.fs.WindowsFileSystemProvider.implDelete(WindowsFileSystemProvider.java:275)
+	at java.base/sun.nio.fs.AbstractFileSystemProvider.deleteIfExists(AbstractFileSystemProvider.java:110)
+	at java.base/java.nio.file.Files.deleteIfExists(Files.java:1191)
+	at com.browserstack.utils.UtilityMethods.a(Unknown Source)
+	at com.browserstack.utils.UtilityMethods.a(Unknown Source)
+	at com.browserstack.utils.UtilityMethods.sendLogs(Unknown Source)
+	at com.browserstack.BrowserStackJavaAgent$FinalExecution.a(Unknown Source)
+	at com.browserstack.BrowserStackJavaAgent$FinalExecution.a(Unknown Source)
+	at com.browserstack.BrowserStackJavaAgent$FinalExecution.run(Unknown Source)
+
+22:46:32.758 [Thread-0] DEBUG c.browserstack.utils.UtilityMethods - Browserstack Gradle Config File does not exist.
+22:46:32.763 [Thread-0] INFO  c.browserstack.utils.UtilityMethods - Visit https://automation.browserstack.com/builds/qsyzxxczolsbsktuf5mko9hm8qxwngqdz3jr9eby to view build report, insights, and many more debugging information all at one place!
+22:46:32.763 [Thread-0] INFO  c.b.config.BrowserStackConfig - INFO
+22:46:32.764 [Thread-0] INFO  c.browserstack.utils.UtilityMethods - View build on BrowserStack dashboard: 
+22:46:32.764 [Thread-0] INFO  c.b.config.BrowserStackConfig - INFO
+22:46:32.767 [Thread-0] DEBUG c.browserstack.utils.UtilityMethods - quitAllWebDriversForCLIFlow: Starting cleanup process
+22:46:32.767 [Thread-0] DEBUG c.browserstack.utils.UtilityMethods - quitAllWebDriversForCLIFlow: No automation framework instances found to quit for CLI flow
+22:46:32.769 [Thread-0] INFO  c.browserstack.BrowserStackJavaAgent - SDK run ended for id: f7103651-3e96-4982-adc4-46e90270979a, testhub id: qsyzxxczolsbsktuf5mko9hm8qxwngqdz3jr9eby
+22:46:32.769 [Thread-0] INFO  c.b.config.BrowserStackConfig - INFO
+22:49:07.685 [main] DEBUG c.browserstack.BrowserStackJavaAgent - Extracted CLI argument from system : null
+22:49:07.692 [main] INFO  c.browserstack.BrowserStackJavaAgent - Selenium version detected - 4.40.0
+22:49:07.693 [main] INFO  c.browserstack.BrowserStackJavaAgent - Appium version detected - 10.0.0
+22:49:07.840 [main] DEBUG c.b.config.BrowserStackConfig - Cli Config passed - {basedir=C\:\\Users\\User\\Downloads\\eclipse-java-2024-06-R-win32-x86_64\\eclipse\\Appium\\AppiumFrameWorkCloud, localrepository=C\:\\Users\\User\\.m2\\repository}
+22:49:07.845 [main] INFO  c.b.config.BrowserStackConfig - Detected Framework testng
+22:49:07.852 [main] INFO  c.b.config.BrowserStackConfig - Setting value of testReporting as specified in your browserstack.yml to true
+22:49:08.112 [main] INFO  c.browserstack.BrowserStackJavaAgent - Using app: [-bs://1016cd2423ead38d02c9e11c901c88bfb8292b40]
+22:49:08.112 [main] INFO  c.browserstack.BrowserStackJavaAgent - Framework set to testng
+22:49:08.115 [main] INFO  c.browserstack.BrowserStackJavaAgent - SDK run started with id: d1934bf4-88b7-44b3-91a7-5a54ec0de3ad
+22:49:08.115 [main] INFO  c.b.config.BrowserStackConfig - INFO
+22:49:08.128 [main] DEBUG com.browserstack.v2.SdkCliUtils - File C:\Users\User\.browserstack already exist
+22:49:08.130 [main] DEBUG com.browserstack.v2.SdkCliUtils - Current CLI Path Found: C:\Users\User\.browserstack\cli\binary-win-x64.exe
+22:49:08.130 [main] DEBUG com.browserstack.v2.SdkCliUtils - Adding sdk_framework parameter: testng
+22:49:09.063 [main] INFO  com.browserstack.v2.SdkCliUtils - CLI update check successful. Status: 200
+22:49:09.065 [main] DEBUG com.browserstack.v2.SdkCliUtils - Resolved binary path: C:\Users\User\.browserstack\cli\binary-win-x64.exe
+22:49:09.078 [main] DEBUG com.browserstack.v2.SdkCLI - startMain: main-process starting
+22:49:09.078 [main] INFO  com.browserstack.v2.SdkCLI - spawning command='C:\Users\User\.browserstack\cli\binary-win-x64.exe' 'sdk' 'tcp'
+22:49:09.597 [ForkJoinPool.commonPool-worker-1] INFO  com.browserstack.v2.SdkCLI - loadCLIParams: start binSessionId=3a6d83e6-e15d-466f-bf88-08229a3fb821 listenAddress=127.0.0.1:5400
+22:49:09.598 [main] DEBUG com.browserstack.v2.SdkCLI - startMain: main-process started
+22:49:09.598 [main] DEBUG com.browserstack.v2.SdkCLI - startMain: main-process connecting {id=3a6d83e6-e15d-466f-bf88-08229a3fb821, port=5400, listen=127.0.0.1:5400}
+22:49:09.609 [main] DEBUG com.browserstack.v2.SdkCliUtils - File C:\Users\User\.browserstack already exist
+22:49:09.653 [main] DEBUG com.browserstack.v2.SdkCLI - detected testngVersion: 7.11.0
+22:49:17.436 [main] DEBUG com.browserstack.v2.SdkCLI - start-bin-session=bin_session_id: "3a6d83e6-e15d-466f-bf88-08229a3fb821"
+config: "{\"userName\":\"sanban_aS5wxE\",\"accessKey\":\"pYF7GJbcs3JzxYTbPgXs\",\"projectName\":\"BrowserStack Sample\",\"buildName\":\"browserstack build\",\"buildIdentifier\":\"#2\",\"app\":\"bs://1016cd2423ead38d02c9e11c901c88bfb8292b40\",\"platforms\":[{\"deviceName\":\"Samsung Galaxy S22 Ultra\",\"platformVersion\":\"12.0\",\"platformName\":\"android\"},{\"deviceName\":\"Samsung Galaxy S21\",\"platformVersion\":\"11.0\",\"platformName\":\"android\"},{\"deviceName\":\"Google Pixel 6 Pro\",\"platformVersion\":\"12.0\",\"platformName\":\"android\"}],\"parallelsPerPlatform\":1,\"source\":\"java:appium-eclipse:v1.0.10\",\"browserstackLocal\":true,\"debug\":false,\"networkLogs\":false,\"consoleLogs\":\"errors\",\"testObservability\":true,\"accessibility\":false,\"browserstackAutomation\":true,\"selfHeal\":false,\"disableAutoCaptureLogs\":false,\"testhub\":true,\"additionalPlatforms\":[],\"additionalParams\":{},\"testContextOptions\":{\"skipSessionStatus\":false,\"skipSessionName\":false},\"logDir\":\"C:\\\\Users\\\\User\\\\Downloads\\\\eclipse-java-2024-06-R-win32-x86_64\\\\eclipse\\\\Appium\\\\AppiumFrameWorkCloud\\\\log\",\"browserStackLocalOptions\":{\"localIdentifier\":\"Jan_20_2249_TYSS-Masiha_06fs\",\"key\":\"pYF7GJbcs3JzxYTbPgXs\",\"skipBinaryInitialisation\":false},\"testOrchestrationOptions\":{\"retryTestsOnFailure\":{},\"abortBuildOnFailure\":{}},\"apis\":{\"automate\":{\"hub\":\"https://hub.browserstack.com\",\"cdp\":\"https://cdp.browserstack.com\",\"api\":\"https://api.browserstack.com\",\"upload\":\"https://api-cloud.browserstack.com\"},\"appAutomate\":{\"hub\":\"https://hub.browserstack.com\",\"api\":\"https://api.browserstack.com\",\"upload\":\"https://api-cloud.browserstack.com\"},\"percy\":{\"api\":\"https://api.browserstack.com\"},\"turboScale\":{\"api\":\"https://grid.browserstack.com\"},\"accessibility\":{\"api\":\"https://accessibility.browserstack.com\"},\"appAccessibility\":{\"api\":\"https://app-accessibility.browserstack.com\"},\"observability\":{\"api\":\"https://collector-observability.browserstack.com\",\"upload\":\"https://upload-observability.browserstack.com\"},\"configServer\":{\"api\":\"https://sdk.browserstack.com\"},\"edsInstrumentation\":{\"api\":\"https://eds.browserstack.com\"},\"tcg\":{\"api\":\"https://tcg.browserstack.com\"}},\"hubUrl\":\"https://hub.browserstack.com/wd/hub\",\"proxySettings\":{}}"
+testhub {
+  jwt: "eyJhbGciOiJSUzI1NiJ9.eyJleHAiOiIxNzY4OTQwMzUxIiwiaXNzIjoid3d3LmJyb3dzZXJzdGFjay5jb20iLCJzdWIiOjEwNTgyNTU2LCJzY29wZSI6eyJwcm9kdWN0Ijoic2RrIiwidXNlcl9hY2Nlc3MiOnsidGVzdF9vYnNlcnZhYmlsaXR5IjoxLCJhdXRvbWF0ZSI6MSwiYXBwX2F1dG9tYXRlIjoxLCJwZXJjeSI6MSwiYXBwX3BlcmN5IjoxLCJhY2Nlc3NpYmlsaXR5X3Rlc3RpbmciOjEsImFwcF9hY2Nlc3NpYmlsaXR5X3Rlc3RpbmciOjEsImF1dG9tYXRlX3R1cmJvc2NhbGUiOjEsImxvd19jb2RlX2F1dG9tYXRpb24iOjF9LCJpYWFtX3JvbGUiOiJvd25lciJ9LCJncm91cF9pZCI6MTA0OTY5ODYsInRlYW1faWQiOm51bGwsInVkYWNfYWNjZXNzIjoiZ2xvYmFsIn0.T2Gmpevl9BNIiOk0NvCbOpEdnFMPetqq15D0_eUirLqOIP92EEIE99b-eptTmSPeE3rinO0ZsSB3yV_iwqB9S8LPJ4RJ1LdDdtmDSeGv_ssbV0FC4RwzASSVgr_mPAOENVr7EXrYBIbRw3W2uNqie-8lhkBw9f9mHohHEaQp4tqUmB36sbzgbPVc5v-9F9ix1N6Zib4ueqPAemigBLDooPoDFu62kXp7kbr1OcQjjPPFczICxh0djYvz01eNEx1SAts4IPuo0OoNQcVPxqqtFg8BN7WrwcfXdAjBtMUNNVnNhyHhUvkmsSUgXTtMp02Dula1LNCHyVXTw2_juHyH1Q"
+  build_hashed_id: "oamgujgbh0fxztebls5ta6hpxqdk7bizskdiqypg"
+  testhub_events: true
+}
+observability {
+  success: true
+}
+percy {
+  5: "app"
+}
+session_framework: "basedir=C\\:\\\\Users\\\\User\\\\Downloads\\\\eclipse-java-2024-06-R-win32-x86_64\\\\eclipse\\\\Appium\\\\AppiumFrameWorkCloud,localrepository=C\\:\\\\Users\\\\User\\\\.m2\\\\repository"
+8: "selenium"
+
+22:49:17.448 [main] DEBUG com.browserstack.v2.SdkCLI - BROWSERSTACK_TESTHUB_UUID : oamgujgbh0fxztebls5ta6hpxqdk7bizskdiqypg
+22:49:17.449 [main] DEBUG com.browserstack.v2.SdkCLI - startChild: child-process connecting
+22:49:17.468 [main] DEBUG com.browserstack.v2.SdkCLI - connect-bin-session=bin_session_id: "3a6d83e6-e15d-466f-bf88-08229a3fb821"
+config: "{\"userName\":\"sanban_aS5wxE\",\"accessKey\":\"pYF7GJbcs3JzxYTbPgXs\",\"projectName\":\"BrowserStack Sample\",\"buildName\":\"browserstack build\",\"buildIdentifier\":\"#2\",\"app\":\"bs://1016cd2423ead38d02c9e11c901c88bfb8292b40\",\"platforms\":[{\"deviceName\":\"Samsung Galaxy S22 Ultra\",\"platformVersion\":\"12.0\",\"platformName\":\"android\"},{\"deviceName\":\"Samsung Galaxy S21\",\"platformVersion\":\"11.0\",\"platformName\":\"android\"},{\"deviceName\":\"Google Pixel 6 Pro\",\"platformVersion\":\"12.0\",\"platformName\":\"android\"}],\"parallelsPerPlatform\":1,\"source\":\"java:appium-eclipse:v1.0.10\",\"browserstackLocal\":true,\"debug\":false,\"networkLogs\":false,\"consoleLogs\":\"errors\",\"testObservability\":true,\"accessibility\":false,\"browserstackAutomation\":true,\"selfHeal\":false,\"disableAutoCaptureLogs\":false,\"testhub\":true,\"additionalPlatforms\":[],\"additionalParams\":{},\"testContextOptions\":{\"skipSessionStatus\":false,\"skipSessionName\":false},\"logDir\":\"C:\\\\Users\\\\User\\\\Downloads\\\\eclipse-java-2024-06-R-win32-x86_64\\\\eclipse\\\\Appium\\\\AppiumFrameWorkCloud\\\\log\",\"browserStackLocalOptions\":{\"localIdentifier\":\"Jan_20_2249_TYSS-Masiha_06fs\",\"key\":\"pYF7GJbcs3JzxYTbPgXs\",\"skipBinaryInitialisation\":false},\"testOrchestrationOptions\":{\"retryTestsOnFailure\":{},\"abortBuildOnFailure\":{}},\"apis\":{\"automate\":{\"hub\":\"https://hub.browserstack.com\",\"cdp\":\"https://cdp.browserstack.com\",\"api\":\"https://api.browserstack.com\",\"upload\":\"https://api-cloud.browserstack.com\"},\"appAutomate\":{\"hub\":\"https://hub.browserstack.com\",\"api\":\"https://api.browserstack.com\",\"upload\":\"https://api-cloud.browserstack.com\"},\"percy\":{\"api\":\"https://api.browserstack.com\"},\"turboScale\":{\"api\":\"https://grid.browserstack.com\"},\"accessibility\":{\"api\":\"https://accessibility.browserstack.com\"},\"appAccessibility\":{\"api\":\"https://app-accessibility.browserstack.com\"},\"observability\":{\"api\":\"https://collector-observability.browserstack.com\",\"upload\":\"https://upload-observability.browserstack.com\"},\"configServer\":{\"api\":\"https://sdk.browserstack.com\"},\"edsInstrumentation\":{\"api\":\"https://eds.browserstack.com\"},\"tcg\":{\"api\":\"https://tcg.browserstack.com\"}},\"hubUrl\":\"https://hub-aps.browserstack.com/wd/hub\",\"proxySettings\":{}}"
+testhub {
+  jwt: "eyJhbGciOiJSUzI1NiJ9.eyJleHAiOiIxNzY4OTQwMzUxIiwiaXNzIjoid3d3LmJyb3dzZXJzdGFjay5jb20iLCJzdWIiOjEwNTgyNTU2LCJzY29wZSI6eyJwcm9kdWN0Ijoic2RrIiwidXNlcl9hY2Nlc3MiOnsidGVzdF9vYnNlcnZhYmlsaXR5IjoxLCJhdXRvbWF0ZSI6MSwiYXBwX2F1dG9tYXRlIjoxLCJwZXJjeSI6MSwiYXBwX3BlcmN5IjoxLCJhY2Nlc3NpYmlsaXR5X3Rlc3RpbmciOjEsImFwcF9hY2Nlc3NpYmlsaXR5X3Rlc3RpbmciOjEsImF1dG9tYXRlX3R1cmJvc2NhbGUiOjEsImxvd19jb2RlX2F1dG9tYXRpb24iOjF9LCJpYWFtX3JvbGUiOiJvd25lciJ9LCJncm91cF9pZCI6MTA0OTY5ODYsInRlYW1faWQiOm51bGwsInVkYWNfYWNjZXNzIjoiZ2xvYmFsIn0.T2Gmpevl9BNIiOk0NvCbOpEdnFMPetqq15D0_eUirLqOIP92EEIE99b-eptTmSPeE3rinO0ZsSB3yV_iwqB9S8LPJ4RJ1LdDdtmDSeGv_ssbV0FC4RwzASSVgr_mPAOENVr7EXrYBIbRw3W2uNqie-8lhkBw9f9mHohHEaQp4tqUmB36sbzgbPVc5v-9F9ix1N6Zib4ueqPAemigBLDooPoDFu62kXp7kbr1OcQjjPPFczICxh0djYvz01eNEx1SAts4IPuo0OoNQcVPxqqtFg8BN7WrwcfXdAjBtMUNNVnNhyHhUvkmsSUgXTtMp02Dula1LNCHyVXTw2_juHyH1Q"
+  build_hashed_id: "oamgujgbh0fxztebls5ta6hpxqdk7bizskdiqypg"
+  testhub_events: true
+}
+observability {
+  success: true
+}
+percy {
+  5: "app"
+}
+session_framework: "selenium"
+test_orchestration {
+  retry_tests_on_failure {
+  }
+  abort_build_on_failure {
+  }
+}
+
+22:49:17.470 [main] INFO  com.browserstack.v2.SdkCLI - loadBinResponse: Loading modules as per LoadBinResponse=bin_session_id: "3a6d83e6-e15d-466f-bf88-08229a3fb821"
+config: "{\"userName\":\"sanban_aS5wxE\",\"accessKey\":\"pYF7GJbcs3JzxYTbPgXs\",\"projectName\":\"BrowserStack Sample\",\"buildName\":\"browserstack build\",\"buildIdentifier\":\"#2\",\"app\":\"bs://1016cd2423ead38d02c9e11c901c88bfb8292b40\",\"platforms\":[{\"deviceName\":\"Samsung Galaxy S22 Ultra\",\"platformVersion\":\"12.0\",\"platformName\":\"android\"},{\"deviceName\":\"Samsung Galaxy S21\",\"platformVersion\":\"11.0\",\"platformName\":\"android\"},{\"deviceName\":\"Google Pixel 6 Pro\",\"platformVersion\":\"12.0\",\"platformName\":\"android\"}],\"parallelsPerPlatform\":1,\"source\":\"java:appium-eclipse:v1.0.10\",\"browserstackLocal\":true,\"debug\":false,\"networkLogs\":false,\"consoleLogs\":\"errors\",\"testObservability\":true,\"accessibility\":false,\"browserstackAutomation\":true,\"selfHeal\":false,\"disableAutoCaptureLogs\":false,\"testhub\":true,\"additionalPlatforms\":[],\"additionalParams\":{},\"testContextOptions\":{\"skipSessionStatus\":false,\"skipSessionName\":false},\"logDir\":\"C:\\\\Users\\\\User\\\\Downloads\\\\eclipse-java-2024-06-R-win32-x86_64\\\\eclipse\\\\Appium\\\\AppiumFrameWorkCloud\\\\log\",\"browserStackLocalOptions\":{\"localIdentifier\":\"Jan_20_2249_TYSS-Masiha_06fs\",\"key\":\"pYF7GJbcs3JzxYTbPgXs\",\"skipBinaryInitialisation\":false},\"testOrchestrationOptions\":{\"retryTestsOnFailure\":{},\"abortBuildOnFailure\":{}},\"apis\":{\"automate\":{\"hub\":\"https://hub.browserstack.com\",\"cdp\":\"https://cdp.browserstack.com\",\"api\":\"https://api.browserstack.com\",\"upload\":\"https://api-cloud.browserstack.com\"},\"appAutomate\":{\"hub\":\"https://hub.browserstack.com\",\"api\":\"https://api.browserstack.com\",\"upload\":\"https://api-cloud.browserstack.com\"},\"percy\":{\"api\":\"https://api.browserstack.com\"},\"turboScale\":{\"api\":\"https://grid.browserstack.com\"},\"accessibility\":{\"api\":\"https://accessibility.browserstack.com\"},\"appAccessibility\":{\"api\":\"https://app-accessibility.browserstack.com\"},\"observability\":{\"api\":\"https://collector-observability.browserstack.com\",\"upload\":\"https://upload-observability.browserstack.com\"},\"configServer\":{\"api\":\"https://sdk.browserstack.com\"},\"edsInstrumentation\":{\"api\":\"https://eds.browserstack.com\"},\"tcg\":{\"api\":\"https://tcg.browserstack.com\"}},\"hubUrl\":\"https://hub-aps.browserstack.com/wd/hub\",\"proxySettings\":{}}"
+testhub {
+  jwt: "eyJhbGciOiJSUzI1NiJ9.eyJleHAiOiIxNzY4OTQwMzUxIiwiaXNzIjoid3d3LmJyb3dzZXJzdGFjay5jb20iLCJzdWIiOjEwNTgyNTU2LCJzY29wZSI6eyJwcm9kdWN0Ijoic2RrIiwidXNlcl9hY2Nlc3MiOnsidGVzdF9vYnNlcnZhYmlsaXR5IjoxLCJhdXRvbWF0ZSI6MSwiYXBwX2F1dG9tYXRlIjoxLCJwZXJjeSI6MSwiYXBwX3BlcmN5IjoxLCJhY2Nlc3NpYmlsaXR5X3Rlc3RpbmciOjEsImFwcF9hY2Nlc3NpYmlsaXR5X3Rlc3RpbmciOjEsImF1dG9tYXRlX3R1cmJvc2NhbGUiOjEsImxvd19jb2RlX2F1dG9tYXRpb24iOjF9LCJpYWFtX3JvbGUiOiJvd25lciJ9LCJncm91cF9pZCI6MTA0OTY5ODYsInRlYW1faWQiOm51bGwsInVkYWNfYWNjZXNzIjoiZ2xvYmFsIn0.T2Gmpevl9BNIiOk0NvCbOpEdnFMPetqq15D0_eUirLqOIP92EEIE99b-eptTmSPeE3rinO0ZsSB3yV_iwqB9S8LPJ4RJ1LdDdtmDSeGv_ssbV0FC4RwzASSVgr_mPAOENVr7EXrYBIbRw3W2uNqie-8lhkBw9f9mHohHEaQp4tqUmB36sbzgbPVc5v-9F9ix1N6Zib4ueqPAemigBLDooPoDFu62kXp7kbr1OcQjjPPFczICxh0djYvz01eNEx1SAts4IPuo0OoNQcVPxqqtFg8BN7WrwcfXdAjBtMUNNVnNhyHhUvkmsSUgXTtMp02Dula1LNCHyVXTw2_juHyH1Q"
+  build_hashed_id: "oamgujgbh0fxztebls5ta6hpxqdk7bizskdiqypg"
+  testhub_events: true
+}
+observability {
+  success: true
+}
+percy {
+  5: "app"
+}
+session_framework: "selenium"
+test_orchestration {
+  retry_tests_on_failure {
+  }
+  abort_build_on_failure {
+  }
+}
+
+22:49:17.479 [main] DEBUG com.browserstack.v2.SdkCLI - loadBinResponse: configured module=WebdriverModule & 3a6d83e6-e15d-466f-bf88-08229a3fb821
+22:49:17.479 [main] DEBUG com.browserstack.v2.SdkCLI - loadBinResponse: configured module=ObservabilityModule & 3a6d83e6-e15d-466f-bf88-08229a3fb821
+22:49:17.479 [main] DEBUG com.browserstack.v2.SdkCLI - loadBinResponse: configured module=PlaywrightModule & 3a6d83e6-e15d-466f-bf88-08229a3fb821
+22:49:17.479 [main] DEBUG com.browserstack.v2.SdkCLI - loadBinResponse: configured module=TestHubModule & 3a6d83e6-e15d-466f-bf88-08229a3fb821
+22:49:17.484 [main] INFO  com.browserstack.v2.SdkCLI - startChild: child-process connected
+22:49:17.485 [main] INFO  com.browserstack.v2.SdkCLI - startMain: main-process connected
+22:49:21.857 [main] INFO  c.browserstack.BrowserStackJavaAgent - Project and debug logs are captured by default. To disable, set disableAutoCaptureLogs: true in config.
+22:49:21.864 [main] INFO  com.browserstack.testOps.Listener - onStart: CLI is active
+22:49:22.469 [main] DEBUG com.browserstack.v2.SdkCLI - Setting up testng framework
+22:49:22.472 [main] DEBUG com.browserstack.v2.SdkCLI - Setting up Selenium Framework
+22:49:22.849 [main] INFO  com.browserstack.testOps.Listener - logCreated: CLI is active
+22:49:22.850 [main] INFO  com.browserstack.testOps.Listener - logCreated: CLI is active
+22:49:22.853 [main] INFO  com.browserstack.testOps.Listener - logCreated: CLI is active
+22:49:22.854 [main] INFO  com.browserstack.testOps.Listener - logCreated: CLI is active
+22:49:22.854 [main] INFO  com.browserstack.testOps.Listener - logCreated: CLI is active
+22:49:22.868 [main] INFO  com.browserstack.testOps.Listener - logCreated: CLI is active
+22:49:22.868 [main] INFO  com.browserstack.testOps.Listener - logCreated: CLI is active
+22:49:22.868 [main] INFO  com.browserstack.testOps.Listener - logCreated: CLI is active
+22:49:22.868 [main] INFO  com.browserstack.testOps.Listener - logCreated: CLI is active
+22:49:22.868 [main] INFO  com.browserstack.testOps.Listener - logCreated: CLI is active
+22:49:22.875 [main] INFO  com.browserstack.testOps.Listener - logCreated: CLI is active
+22:49:22.875 [main] INFO  com.browserstack.testOps.Listener - logCreated: CLI is active
+22:49:22.875 [main] INFO  com.browserstack.testOps.Listener - logCreated: CLI is active
+22:49:22.877 [main] INFO  com.browserstack.testOps.Listener - logCreated: CLI is active
+22:49:22.877 [main] INFO  com.browserstack.testOps.Listener - logCreated: CLI is active
+22:49:22.903 [TestNG-tests-3] INFO  c.b.v2.framework.TestNgFramework - trackTestNgTest: saved instance contextId=-1083357175 target=Test-2@2 instances=[34, 35, -1083357175, -1083358137]
+22:49:22.903 [TestNG-tests-1] INFO  c.b.v2.framework.TestNgFramework - trackTestNgTest: saved instance contextId=-1083359099 target=Test-0@0 instances=[33, 34, 35, -1083357175, -1083359099, -1083358137]
+22:49:22.903 [TestNG-tests-2] INFO  c.b.v2.framework.TestNgFramework - trackTestNgTest: saved instance contextId=-1083358137 target=Test-1@1 instances=[34, 35, -1083357175, -1083358137]
+22:49:22.903 [TestNG-tests-1] INFO  c.b.v2.framework.TestNgFramework - trackEvent: found instance, testFrameworkState=TestFrameworkState.INIT_TEST hookState=HookState.PRE instance=-1083359099
+22:49:22.903 [TestNG-tests-2] INFO  c.b.v2.framework.TestNgFramework - trackEvent: found instance, testFrameworkState=TestFrameworkState.INIT_TEST hookState=HookState.PRE instance=-1083358137
+22:49:22.903 [TestNG-tests-3] INFO  c.b.v2.framework.TestNgFramework - trackEvent: found instance, testFrameworkState=TestFrameworkState.INIT_TEST hookState=HookState.PRE instance=-1083357175
+22:49:22.904 [TestNG-tests-2] INFO  c.b.v2.framework.TestNgFramework - trackEvent: loaded instance, testFrameworkState=TestFrameworkState.INIT_TEST hookState=HookState.PRE instance=-1083358137
+22:49:22.904 [TestNG-tests-1] INFO  c.b.v2.framework.TestNgFramework - trackEvent: loaded instance, testFrameworkState=TestFrameworkState.INIT_TEST hookState=HookState.PRE instance=-1083359099
+22:49:22.904 [TestNG-tests-3] INFO  c.b.v2.framework.TestNgFramework - trackEvent: loaded instance, testFrameworkState=TestFrameworkState.INIT_TEST hookState=HookState.PRE instance=-1083357175
+22:49:22.944 [Test-1@1] INFO  c.b.v2.framework.TestNgFramework - trackEvent: found instance, testFrameworkState=TestFrameworkState.TEST hookState=HookState.PRE instance=-1083358137
+22:49:22.944 [Test-2@2] INFO  c.b.v2.framework.TestNgFramework - trackEvent: found instance, testFrameworkState=TestFrameworkState.TEST hookState=HookState.PRE instance=-1083357175
+22:49:22.944 [Test-0@0] INFO  c.b.v2.framework.TestNgFramework - trackEvent: found instance, testFrameworkState=TestFrameworkState.TEST hookState=HookState.PRE instance=-1083359099
+22:49:22.946 [Test-2@2] DEBUG c.browserstack.utils.UtilityMethods - [findFileMatcher] Current Path is :: C:\Users\User\Downloads\eclipse-java-2024-06-R-win32-x86_64\eclipse\Appium\AppiumFrameWorkCloud, TestClass :: org\MFAcademy\eCommerce_01
+22:49:22.946 [Test-1@1] DEBUG c.browserstack.utils.UtilityMethods - [findFileMatcher] Current Path is :: C:\Users\User\Downloads\eclipse-java-2024-06-R-win32-x86_64\eclipse\Appium\AppiumFrameWorkCloud, TestClass :: org\MFAcademy\eCommerce_01
+22:49:22.946 [Test-0@0] DEBUG c.browserstack.utils.UtilityMethods - [findFileMatcher] Current Path is :: C:\Users\User\Downloads\eclipse-java-2024-06-R-win32-x86_64\eclipse\Appium\AppiumFrameWorkCloud, TestClass :: org\MFAcademy\eCommerce_01
+22:49:23.025 [Test-1@1] INFO  c.b.v2.framework.TestNgFramework - trackEvent: loaded initial test data to instance, testFrameworkState=TestFrameworkState.TEST hookState=HookState.PRE instance=-1083358137 instanceThreadId=34 testResult=Test-1 testData={test_uuid=4308c278-aaa6-4b3d-b50e-e5d48305098a, test_file_path=src\test\java\org\MFAcademy\eCommerce_01.java, test_scope=Suite.org.MFAcademy.eCommerce_01, test_meta={}, test_scopes=[Suite, org.MFAcademy.eCommerce_01], test_code=public void org.MFAcademy.eCommerce_01.FillForm_ErrorValidation() throws java.lang.InterruptedException, test_session_name=org.MFAcademy.eCommerce_01-FillForm_ErrorValidation, test_name=FillForm_ErrorValidation, test_tags=[Smoke], custom_metadata={}, test_id=Test-1@1, test_location=src\test\java\org\MFAcademy\eCommerce_01.java}
+22:49:23.026 [Test-1@1] INFO  c.b.v2.module.WebdriverModule - onBeforeTest: event=com.browserstack.v2.eventBus.Event@4a549451
+22:49:23.026 [Test-1@1] INFO  c.b.v2.module.PlaywrightModule - onBeforeTest: event=com.browserstack.v2.eventBus.Event@4a549451
+22:49:23.026 [Test-1@1] INFO  c.b.v2.module.TestHubModule - onBeforeTest: event={com.browserstack.v2.eventBus.Event@4a549451}
+22:49:23.026 [Test-1@1] INFO  c.b.v2.module.TestHubModule - onBeforeTest: No automation instance found, skipping sending test session event
+22:49:23.028 [Test-0@0] INFO  c.b.v2.framework.TestNgFramework - trackEvent: loaded initial test data to instance, testFrameworkState=TestFrameworkState.TEST hookState=HookState.PRE instance=-1083359099 instanceThreadId=33 testResult=Test-0 testData={test_uuid=9b5c10d0-1f80-4402-a74f-8dc7542686ff, test_file_path=src\test\java\org\MFAcademy\eCommerce_01.java, test_scope=Suite.org.MFAcademy.eCommerce_01, test_meta={}, test_scopes=[Suite, org.MFAcademy.eCommerce_01], test_code=public void org.MFAcademy.eCommerce_01.FillForm_ErrorValidation() throws java.lang.InterruptedException, test_session_name=org.MFAcademy.eCommerce_01-FillForm_ErrorValidation, test_name=FillForm_ErrorValidation, test_tags=[Smoke], custom_metadata={}, test_id=Test-0@0, test_location=src\test\java\org\MFAcademy\eCommerce_01.java}
+22:49:23.028 [Test-0@0] INFO  c.b.v2.module.WebdriverModule - onBeforeTest: event=com.browserstack.v2.eventBus.Event@554986ae
+22:49:23.028 [Test-0@0] INFO  c.b.v2.module.PlaywrightModule - onBeforeTest: event=com.browserstack.v2.eventBus.Event@554986ae
+22:49:23.028 [Test-0@0] INFO  c.b.v2.module.TestHubModule - onBeforeTest: event={com.browserstack.v2.eventBus.Event@554986ae}
+22:49:23.028 [Test-0@0] INFO  c.b.v2.module.TestHubModule - onBeforeTest: No automation instance found, skipping sending test session event
+22:49:23.030 [Test-2@2] INFO  c.b.v2.framework.TestNgFramework - trackEvent: loaded initial test data to instance, testFrameworkState=TestFrameworkState.TEST hookState=HookState.PRE instance=-1083357175 instanceThreadId=35 testResult=Test-2 testData={test_uuid=31216507-4af1-470f-8a4d-1f0afb8210c2, test_file_path=src\test\java\org\MFAcademy\eCommerce_01.java, test_scope=Suite.org.MFAcademy.eCommerce_01, test_meta={}, test_scopes=[Suite, org.MFAcademy.eCommerce_01], test_code=public void org.MFAcademy.eCommerce_01.FillForm_ErrorValidation() throws java.lang.InterruptedException, test_session_name=org.MFAcademy.eCommerce_01-FillForm_ErrorValidation, test_name=FillForm_ErrorValidation, test_tags=[Smoke], custom_metadata={}, test_id=Test-2@2, test_location=src\test\java\org\MFAcademy\eCommerce_01.java}
+22:49:23.030 [Test-2@2] INFO  c.b.v2.module.WebdriverModule - onBeforeTest: event=com.browserstack.v2.eventBus.Event@4746f87e
+22:49:23.030 [Test-2@2] INFO  c.b.v2.module.PlaywrightModule - onBeforeTest: event=com.browserstack.v2.eventBus.Event@4746f87e
+22:49:23.030 [Test-2@2] INFO  c.b.v2.module.TestHubModule - onBeforeTest: event={com.browserstack.v2.eventBus.Event@4746f87e}
+22:49:23.031 [Test-2@2] INFO  c.b.v2.module.TestHubModule - onBeforeTest: No automation instance found, skipping sending test session event
+22:49:23.057 [Test-1@1] INFO  c.b.v2.module.TestHubModule - sendTestFrameworkEvent: event=com.browserstack.v2.eventBus.Event@4a549451, response=success: true
+
+22:49:23.057 [Test-0@0] INFO  c.b.v2.module.TestHubModule - sendTestFrameworkEvent: event=com.browserstack.v2.eventBus.Event@554986ae, response=success: true
+
+22:49:23.057 [Test-2@2] INFO  c.b.v2.module.TestHubModule - sendTestFrameworkEvent: event=com.browserstack.v2.eventBus.Event@4746f87e, response=success: true
+
+22:49:23.059 [Test-1@1] INFO  c.b.v2.module.ObservabilityModule - onBeforeTest: event={instance=com.browserstack.v2.instance.TestFrameworkInstance@7f596cef, testFrameworkState=TestFrameworkState.TEST, testInstance=com.browserstack.v2.instance.TestFrameworkInstance@7f596cef, hookState=HookState.PRE}
+22:49:23.059 [Test-2@2] INFO  c.b.v2.module.ObservabilityModule - onBeforeTest: event={instance=com.browserstack.v2.instance.TestFrameworkInstance@5809ffee, testFrameworkState=TestFrameworkState.TEST, testInstance=com.browserstack.v2.instance.TestFrameworkInstance@5809ffee, hookState=HookState.PRE}
+22:49:23.059 [Test-0@0] INFO  c.b.v2.module.ObservabilityModule - onBeforeTest: event={instance=com.browserstack.v2.instance.TestFrameworkInstance@305bd9cc, testFrameworkState=TestFrameworkState.TEST, testInstance=com.browserstack.v2.instance.TestFrameworkInstance@305bd9cc, hookState=HookState.PRE}
+22:49:23.060 [Test-2@2] INFO  c.b.v2.module.ObservabilityModule - Automation instance is null
+22:49:23.060 [Test-0@0] INFO  c.b.v2.module.ObservabilityModule - Automation instance is null
+22:49:23.060 [Test-1@1] INFO  c.b.v2.module.ObservabilityModule - Automation instance is null
+22:49:26.076 [FillForm_ErrorValidation@0] INFO  c.b.v2.framework.TestNgFramework - trackEvent: found instance, testFrameworkState=TestFrameworkState.LOG_REPORT hookState=HookState.PRE instance=-1083359099
+22:49:26.076 [FillForm_ErrorValidation@2] INFO  c.b.v2.framework.TestNgFramework - trackEvent: found instance, testFrameworkState=TestFrameworkState.LOG_REPORT hookState=HookState.PRE instance=-1083357175
+22:49:26.076 [FillForm_ErrorValidation@1] INFO  c.b.v2.framework.TestNgFramework - trackEvent: found instance, testFrameworkState=TestFrameworkState.LOG_REPORT hookState=HookState.PRE instance=-1083358137
+22:49:26.076 [FillForm_ErrorValidation@0] INFO  c.b.v2.framework.TestNgFramework - trackEvent: found instance, testFrameworkState=TestFrameworkState.LOG_REPORT hookState=HookState.POST instance=-1083359099
+22:49:26.076 [FillForm_ErrorValidation@2] INFO  c.b.v2.framework.TestNgFramework - trackEvent: found instance, testFrameworkState=TestFrameworkState.LOG_REPORT hookState=HookState.POST instance=-1083357175
+22:49:26.076 [FillForm_ErrorValidation@0] INFO  c.b.v2.framework.TestNgFramework - trackEvent: load test results
+22:49:26.076 [FillForm_ErrorValidation@2] INFO  c.b.v2.framework.TestNgFramework - trackEvent: load test results
+22:49:26.076 [FillForm_ErrorValidation@1] INFO  c.b.v2.framework.TestNgFramework - trackEvent: found instance, testFrameworkState=TestFrameworkState.LOG_REPORT hookState=HookState.POST instance=-1083358137
+22:49:26.076 [FillForm_ErrorValidation@1] INFO  c.b.v2.framework.TestNgFramework - trackEvent: load test results
+22:49:26.077 [FillForm_ErrorValidation@1] INFO  c.b.v2.framework.TestNgFramework - trackEvent: found instance, testFrameworkState=TestFrameworkState.TEST hookState=HookState.POST instance=-1083358137
+22:49:26.077 [FillForm_ErrorValidation@0] INFO  c.b.v2.framework.TestNgFramework - trackEvent: found instance, testFrameworkState=TestFrameworkState.TEST hookState=HookState.POST instance=-1083359099
+22:49:26.077 [FillForm_ErrorValidation@0] INFO  c.b.v2.module.WebdriverModule - onAfterTest: event=com.browserstack.v2.eventBus.Event@48cc7248
+22:49:26.077 [FillForm_ErrorValidation@1] INFO  c.b.v2.module.WebdriverModule - onAfterTest: event=com.browserstack.v2.eventBus.Event@10c37cb3
+22:49:26.078 [FillForm_ErrorValidation@2] INFO  c.b.v2.framework.TestNgFramework - trackEvent: found instance, testFrameworkState=TestFrameworkState.TEST hookState=HookState.POST instance=-1083357175
+22:49:26.078 [FillForm_ErrorValidation@2] INFO  c.b.v2.module.WebdriverModule - onAfterTest: event=com.browserstack.v2.eventBus.Event@2f55b1e6
+22:49:26.089 [FillForm_ErrorValidation@0] INFO  c.b.v2.module.TestHubModule - sendTestFrameworkEvent: event=com.browserstack.v2.eventBus.Event@48cc7248, response=success: true
+
+22:49:26.089 [FillForm_ErrorValidation@2] INFO  c.b.v2.module.TestHubModule - sendTestFrameworkEvent: event=com.browserstack.v2.eventBus.Event@2f55b1e6, response=success: true
+
+22:49:26.089 [FillForm_ErrorValidation@1] INFO  c.b.v2.module.TestHubModule - sendTestFrameworkEvent: event=com.browserstack.v2.eventBus.Event@10c37cb3, response=success: true
+
+22:49:26.493 [FillForm_ErrorValidation@1] DEBUG c.browserstack.utils.UtilityMethods - quitWebDriverForCLIFlow: [Instance: 16308:34] Starting single instance quit process
+22:49:26.493 [FillForm_ErrorValidation@0] DEBUG c.browserstack.utils.UtilityMethods - quitWebDriverForCLIFlow: [Instance: 16308:33] Starting single instance quit process
+22:49:26.493 [FillForm_ErrorValidation@1] DEBUG c.browserstack.utils.UtilityMethods - quitWebDriverForCLIFlow: [Instance: 16308:34] SdkCLI is running, getting tracked instance
+22:49:26.493 [FillForm_ErrorValidation@0] DEBUG c.browserstack.utils.UtilityMethods - quitWebDriverForCLIFlow: [Instance: 16308:33] SdkCLI is running, getting tracked instance
+22:49:26.493 [FillForm_ErrorValidation@1] DEBUG c.browserstack.utils.UtilityMethods - quitWebDriverForCLIFlow: [Instance: 16308:34] AutomationFramework.getTrackedInstance() returned null, no driver to quit
+22:49:26.493 [FillForm_ErrorValidation@0] DEBUG c.browserstack.utils.UtilityMethods - quitWebDriverForCLIFlow: [Instance: 16308:33] AutomationFramework.getTrackedInstance() returned null, no driver to quit
+22:49:27.368 [FillForm_ErrorValidation@2] DEBUG c.browserstack.utils.UtilityMethods - quitWebDriverForCLIFlow: [Instance: 16308:35] Starting single instance quit process
+22:49:27.368 [FillForm_ErrorValidation@2] DEBUG c.browserstack.utils.UtilityMethods - quitWebDriverForCLIFlow: [Instance: 16308:35] SdkCLI is running, getting tracked instance
+22:49:27.368 [FillForm_ErrorValidation@2] DEBUG c.browserstack.utils.UtilityMethods - quitWebDriverForCLIFlow: [Instance: 16308:35] AutomationFramework.getTrackedInstance() returned null, no driver to quit
+22:49:27.429 [main] INFO  com.browserstack.testOps.Listener - logCreated: CLI is active
+22:49:27.429 [main] INFO  com.browserstack.testOps.Listener - logCreated: CLI is active
+22:49:27.429 [main] INFO  com.browserstack.testOps.Listener - logCreated: CLI is active
+22:49:27.429 [main] INFO  com.browserstack.testOps.Listener - logCreated: CLI is active
+22:49:27.430 [main] INFO  com.browserstack.testOps.Listener - logCreated: CLI is active
+22:49:27.435 [main] INFO  com.browserstack.testOps.Listener - logCreated: CLI is active
+22:49:27.436 [main] INFO  com.browserstack.testOps.Listener - logCreated: CLI is active
+22:49:27.436 [main] INFO  com.browserstack.testOps.Listener - logCreated: CLI is active
+22:49:27.436 [main] INFO  com.browserstack.testOps.Listener - logCreated: CLI is active
+22:49:27.436 [main] INFO  com.browserstack.testOps.Listener - logCreated: CLI is active
+22:49:27.436 [main] INFO  com.browserstack.testOps.Listener - logCreated: CLI is active
+22:49:27.436 [main] INFO  com.browserstack.testOps.Listener - logCreated: CLI is active
+22:49:27.437 [main] INFO  com.browserstack.testOps.Listener - logCreated: CLI is active
+22:49:27.437 [main] INFO  com.browserstack.testOps.Listener - logCreated: CLI is active
+22:49:27.437 [main] INFO  com.browserstack.testOps.Listener - logCreated: CLI is active
+22:49:27.536 [Thread-0] INFO  com.browserstack.testOps.Listener - onComplete: CLI is active
+22:49:27.538 [Thread-0] INFO  com.browserstack.v2.SdkCLI - stop: cli stop triggered
+22:49:32.131 [Thread-0] DEBUG com.browserstack.v2.SdkCLI - stop-bin-session=success: true
+
+22:49:32.151 [Thread-0] INFO  com.browserstack.v2.SdkCLI - stop: shutting down CLI
+22:49:32.505 [Thread-0] DEBUG c.browserstack.utils.UtilityMethods - Browserstack yml path passed - C:\Users\User\Downloads\eclipse-java-2024-06-R-win32-x86_64\eclipse\Appium\AppiumFrameWorkCloud\browserstack.yml
+22:49:34.079 [Thread-0] DEBUG c.browserstack.utils.UtilityMethods - unable to delete debug log: java.nio.file.FileSystemException: C:\Users\User\Downloads\eclipse-java-2024-06-R-win32-x86_64\eclipse\Appium\AppiumFrameWorkCloud\log\browserstack-javaagent.debug.log: The process cannot access the file because it is being used by another process
+	at java.base/sun.nio.fs.WindowsException.translateToIOException(WindowsException.java:92)
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:103)
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:108)
+	at java.base/sun.nio.fs.WindowsFileSystemProvider.implDelete(WindowsFileSystemProvider.java:275)
+	at java.base/sun.nio.fs.AbstractFileSystemProvider.deleteIfExists(AbstractFileSystemProvider.java:110)
+	at java.base/java.nio.file.Files.deleteIfExists(Files.java:1191)
+	at com.browserstack.utils.UtilityMethods.a(Unknown Source)
+	at com.browserstack.utils.UtilityMethods.a(Unknown Source)
+	at com.browserstack.utils.UtilityMethods.sendLogs(Unknown Source)
+	at com.browserstack.BrowserStackJavaAgent$FinalExecution.a(Unknown Source)
+	at com.browserstack.BrowserStackJavaAgent$FinalExecution.a(Unknown Source)
+	at com.browserstack.BrowserStackJavaAgent$FinalExecution.run(Unknown Source)
+
+22:49:34.079 [Thread-0] DEBUG c.browserstack.utils.UtilityMethods - Browserstack Gradle Config File does not exist.
+22:49:34.084 [Thread-0] INFO  c.browserstack.utils.UtilityMethods - Visit https://automation.browserstack.com/builds/oamgujgbh0fxztebls5ta6hpxqdk7bizskdiqypg to view build report, insights, and many more debugging information all at one place!
+22:49:34.084 [Thread-0] INFO  c.b.config.BrowserStackConfig - INFO
+22:49:34.084 [Thread-0] INFO  c.browserstack.utils.UtilityMethods - View build on BrowserStack dashboard: 
+22:49:34.084 [Thread-0] INFO  c.b.config.BrowserStackConfig - INFO
+22:49:34.085 [Thread-0] DEBUG c.browserstack.utils.UtilityMethods - quitAllWebDriversForCLIFlow: Starting cleanup process
+22:49:34.085 [Thread-0] DEBUG c.browserstack.utils.UtilityMethods - quitAllWebDriversForCLIFlow: No automation framework instances found to quit for CLI flow
+22:49:34.086 [Thread-0] INFO  c.browserstack.BrowserStackJavaAgent - SDK run ended for id: d1934bf4-88b7-44b3-91a7-5a54ec0de3ad, testhub id: oamgujgbh0fxztebls5ta6hpxqdk7bizskdiqypg
+22:49:34.086 [Thread-0] INFO  c.b.config.BrowserStackConfig - INFO

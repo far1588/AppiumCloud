@@ -1,0 +1,724 @@
+2026-01-20T17:15:58.822Z CLI info [main]     Server listening on port: 5400
+2026-01-20T17:15:59.796Z CLI info     Config : {"userName":"[REDACTED]","accessKey":"[REDACTED]","projectName":"BrowserStack Sample","buildName":"browserstack build","buildIdentifier":"#${BUILD_NUMBER}","app":"bs://1016cd2423ead38d02c9e11c901c88bfb8292b40","platforms":[{"deviceName":"Samsung Galaxy S22 Ultra","platformVersion":"12.0","platformName":"android"},{"deviceName":"Samsung Galaxy S21","platformVersion":"11.0","platformName":"android"},{"deviceName":"Google Pixel 6 Pro","platformVersion":"12.0","platformName":"android"}],"parallelsPerPlatform":2,"source":"java:appium-eclipse:v1.0.10","browserstackLocal":true,"debug":false,"networkLogs":false,"consoleLogs":"errors","testObservability":true}
+2026-01-20T17:15:59.822Z CLI info     Should start debug utility: undefined
+2026-01-20T17:15:59.825Z CLI info [testhub:module]  [sanban_aS5wxE]   [10c0b533-fd8b-4766-882c-6e35341243d7]  Starting testhub from 9740:0
+2026-01-20T17:15:59.828Z CLI info  [sanban_aS5wxE]   [10c0b533-fd8b-4766-882c-6e35341243d7]  [PRODUCTION] Making POST request to https://sdk.browserstack.com
+2026-01-20T17:15:59.832Z CLI info  [sanban_aS5wxE]   [10c0b533-fd8b-4766-882c-6e35341243d7]  [PRODUCTION] Making GET request to https://hub.browserstack.com
+2026-01-20T17:16:01.012Z CLI info [testhub:module]  [sanban_aS5wxE]   [10c0b533-fd8b-4766-882c-6e35341243d7]  startBuild: response=qsyzxxczolsbsktuf5mko9hm8qxwngqdz3jr9eby
+2026-01-20T17:16:01.017Z CLI info  [sanban_aS5wxE]  [qsyzxxczolsbsktuf5mko9hm8qxwngqdz3jr9eby]  [10c0b533-fd8b-4766-882c-6e35341243d7]  [PRODUCTION] Making POST request to https://api.browserstack.com
+2026-01-20T17:16:01.417Z CLI info  [sanban_aS5wxE]  [qsyzxxczolsbsktuf5mko9hm8qxwngqdz3jr9eby]  [10c0b533-fd8b-4766-882c-6e35341243d7]  [PRODUCTION] Making GET request to https://api.browserstack.com
+2026-01-20T17:16:01.772Z CLI error  [sanban_aS5wxE]  [qsyzxxczolsbsktuf5mko9hm8qxwngqdz3jr9eby]  [10c0b533-fd8b-4766-882c-6e35341243d7]  error invoking callback for eventName: {}
+2026-01-20T17:16:01.772Z CLI error  [sanban_aS5wxE]  [qsyzxxczolsbsktuf5mko9hm8qxwngqdz3jr9eby]  [10c0b533-fd8b-4766-882c-6e35341243d7]  Error: invalid percyToken=null
+    at C:\snapshot\browserstack-binary\cli\dist\index.js
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-01-20T17:16:02.188Z CLI info  [sanban_aS5wxE]  [qsyzxxczolsbsktuf5mko9hm8qxwngqdz3jr9eby]  [10c0b533-fd8b-4766-882c-6e35341243d7]  [PRODUCTION] Making GET request to https://hub-apse.browserstack.com
+2026-01-20T17:16:02.190Z CLI info  [sanban_aS5wxE]  [qsyzxxczolsbsktuf5mko9hm8qxwngqdz3jr9eby]  [10c0b533-fd8b-4766-882c-6e35341243d7]  [PRODUCTION] Making GET request to https://hub-aps.browserstack.com
+2026-01-20T17:16:02.192Z CLI info  [sanban_aS5wxE]  [qsyzxxczolsbsktuf5mko9hm8qxwngqdz3jr9eby]  [10c0b533-fd8b-4766-882c-6e35341243d7]  [PRODUCTION] Making GET request to https://hub-usw.browserstack.com
+2026-01-20T17:16:11.819Z CLI info [appautomate:service]  [sanban_aS5wxE]  [qsyzxxczolsbsktuf5mko9hm8qxwngqdz3jr9eby]  [10c0b533-fd8b-4766-882c-6e35341243d7]  Using app: bs://1016cd2423ead38d02c9e11c901c88bfb8292b40
+2026-01-20T17:16:21.794Z CLI info [testhub:request-queue-handler]  [sanban_aS5wxE]  [qsyzxxczolsbsktuf5mko9hm8qxwngqdz3jr9eby]  [10c0b533-fd8b-4766-882c-6e35341243d7]  Added the event {
+  event_type: 'TestRunStarted',
+  test_run: {
+    type: 'test',
+    framework: 'TestNG',
+    uuid: '4f6f79cb-23c8-4a7b-bee6-2c0729661649',
+    name: 'FillForm_ErrorValidation',
+    body: {
+      lang: 'java',
+      code: 'public void org.MFAcademy.eCommerce_01.FillForm_ErrorValidation() throws java.lang.InterruptedException'
+    },
+    identifier: 'FillForm_ErrorValidation',
+    scope: 'Suite.org.MFAcademy.eCommerce_01',
+    scopes: [ 'Suite', 'org.MFAcademy.eCommerce_01' ],
+    file_name: 'src\\test\\java\\org\\MFAcademy\\eCommerce_01.java',
+    vc_filepath: '',
+    location: 'src\\test\\java\\org\\MFAcademy\\eCommerce_01.java',
+    meta: {},
+    result: 'pending',
+    duration_in_ms: null,
+    started_at: '2026-01-20T17:16:21.764Z',
+    failure: undefined,
+    failure_type: undefined,
+    failure_reason: undefined,
+    retry_of: null,
+    custom_metadata: {},
+    tags: [ 'Smoke' ],
+    customRerunParam: { rerun_name: 'Test-0' },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: false,
+      app_automate: true,
+      lts: false
+    }
+  },
+  logs: []
+} to 9740:0
+2026-01-20T17:16:21.797Z CLI info [testhub:request-queue-handler]  [sanban_aS5wxE]  [qsyzxxczolsbsktuf5mko9hm8qxwngqdz3jr9eby]  [10c0b533-fd8b-4766-882c-6e35341243d7]  Added the event {
+  event_type: 'TestRunStarted',
+  test_run: {
+    type: 'test',
+    framework: 'TestNG',
+    uuid: 'e06cd920-b7e9-4af1-94a2-da2532c16476',
+    name: 'FillForm_ErrorValidation',
+    body: {
+      lang: 'java',
+      code: 'public void org.MFAcademy.eCommerce_01.FillForm_ErrorValidation() throws java.lang.InterruptedException'
+    },
+    identifier: 'FillForm_ErrorValidation',
+    scope: 'Suite.org.MFAcademy.eCommerce_01',
+    scopes: [ 'Suite', 'org.MFAcademy.eCommerce_01' ],
+    file_name: 'src\\test\\java\\org\\MFAcademy\\eCommerce_01.java',
+    vc_filepath: '',
+    location: 'src\\test\\java\\org\\MFAcademy\\eCommerce_01.java',
+    meta: {},
+    result: 'pending',
+    duration_in_ms: null,
+    started_at: '2026-01-20T17:16:21.765Z',
+    failure: undefined,
+    failure_type: undefined,
+    failure_reason: undefined,
+    retry_of: null,
+    custom_metadata: {},
+    tags: [ 'Smoke' ],
+    customRerunParam: { rerun_name: 'Test-2' },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: false,
+      app_automate: true,
+      lts: false
+    }
+  },
+  logs: []
+} to 9740:0
+2026-01-20T17:16:21.800Z CLI info [testhub:request-queue-handler]  [sanban_aS5wxE]  [qsyzxxczolsbsktuf5mko9hm8qxwngqdz3jr9eby]  [10c0b533-fd8b-4766-882c-6e35341243d7]  Added the event {
+  event_type: 'TestRunStarted',
+  test_run: {
+    type: 'test',
+    framework: 'TestNG',
+    uuid: '4d5cca39-e37b-4569-bbd0-69db83d50fd9',
+    name: 'FillForm_ErrorValidation',
+    body: {
+      lang: 'java',
+      code: 'public void org.MFAcademy.eCommerce_01.FillForm_ErrorValidation() throws java.lang.InterruptedException'
+    },
+    identifier: 'FillForm_ErrorValidation',
+    scope: 'Suite.org.MFAcademy.eCommerce_01',
+    scopes: [ 'Suite', 'org.MFAcademy.eCommerce_01' ],
+    file_name: 'src\\test\\java\\org\\MFAcademy\\eCommerce_01.java',
+    vc_filepath: '',
+    location: 'src\\test\\java\\org\\MFAcademy\\eCommerce_01.java',
+    meta: {},
+    result: 'pending',
+    duration_in_ms: null,
+    started_at: '2026-01-20T17:16:21.764Z',
+    failure: undefined,
+    failure_type: undefined,
+    failure_reason: undefined,
+    retry_of: null,
+    custom_metadata: {},
+    tags: [ 'Smoke' ],
+    customRerunParam: { rerun_name: 'Test-1' },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: false,
+      app_automate: true,
+      lts: false
+    }
+  },
+  logs: []
+} to 9740:0
+2026-01-20T17:16:21.959Z CLI info [testhub:request-queue-handler]  [sanban_aS5wxE]  [qsyzxxczolsbsktuf5mko9hm8qxwngqdz3jr9eby]  [10c0b533-fd8b-4766-882c-6e35341243d7]  Processing batch event [
+  {
+    event_type: 'TestRunStarted',
+    test_run: {
+      type: 'test',
+      framework: 'TestNG',
+      uuid: '4f6f79cb-23c8-4a7b-bee6-2c0729661649',
+      name: 'FillForm_ErrorValidation',
+      body: [Object],
+      identifier: 'FillForm_ErrorValidation',
+      scope: 'Suite.org.MFAcademy.eCommerce_01',
+      scopes: [Array],
+      file_name: 'src\\test\\java\\org\\MFAcademy\\eCommerce_01.java',
+      vc_filepath: '',
+      location: 'src\\test\\java\\org\\MFAcademy\\eCommerce_01.java',
+      meta: {},
+      result: 'pending',
+      duration_in_ms: null,
+      started_at: '2026-01-20T17:16:21.764Z',
+      failure: undefined,
+      failure_type: undefined,
+      failure_reason: undefined,
+      retry_of: null,
+      custom_metadata: {},
+      tags: [Array],
+      customRerunParam: [Object],
+      hooks: [],
+      product_map: [Object]
+    },
+    logs: []
+  },
+  {
+    event_type: 'TestRunStarted',
+    test_run: {
+      type: 'test',
+      framework: 'TestNG',
+      uuid: 'e06cd920-b7e9-4af1-94a2-da2532c16476',
+      name: 'FillForm_ErrorValidation',
+      body: [Object],
+      identifier: 'FillForm_ErrorValidation',
+      scope: 'Suite.org.MFAcademy.eCommerce_01',
+      scopes: [Array],
+      file_name: 'src\\test\\java\\org\\MFAcademy\\eCommerce_01.java',
+      vc_filepath: '',
+      location: 'src\\test\\java\\org\\MFAcademy\\eCommerce_01.java',
+      meta: {},
+      result: 'pending',
+      duration_in_ms: null,
+      started_at: '2026-01-20T17:16:21.765Z',
+      failure: undefined,
+      failure_type: undefined,
+      failure_reason: undefined,
+      retry_of: null,
+      custom_metadata: {},
+      tags: [Array],
+      customRerunParam: [Object],
+      hooks: [],
+      product_map: [Object]
+    },
+    logs: []
+  },
+  {
+    event_type: 'TestRunStarted',
+    test_run: {
+      type: 'test',
+      framework: 'TestNG',
+      uuid: '4d5cca39-e37b-4569-bbd0-69db83d50fd9',
+      name: 'FillForm_ErrorValidation',
+      body: [Object],
+      identifier: 'FillForm_ErrorValidation',
+      scope: 'Suite.org.MFAcademy.eCommerce_01',
+      scopes: [Array],
+      file_name: 'src\\test\\java\\org\\MFAcademy\\eCommerce_01.java',
+      vc_filepath: '',
+      location: 'src\\test\\java\\org\\MFAcademy\\eCommerce_01.java',
+      meta: {},
+      result: 'pending',
+      duration_in_ms: null,
+      started_at: '2026-01-20T17:16:21.764Z',
+      failure: undefined,
+      failure_type: undefined,
+      failure_reason: undefined,
+      retry_of: null,
+      custom_metadata: {},
+      tags: [Array],
+      customRerunParam: [Object],
+      hooks: [],
+      product_map: [Object]
+    },
+    logs: []
+  }
+] to 9740:0
+2026-01-20T17:16:21.961Z CLI info  [sanban_aS5wxE]  [qsyzxxczolsbsktuf5mko9hm8qxwngqdz3jr9eby]  [10c0b533-fd8b-4766-882c-6e35341243d7]  [PRODUCTION] Making POST request to https://collector-observability.browserstack.com
+2026-01-20T17:16:24.850Z CLI warn [TEST REPORTING AND ANALYTICS:java:testng]  [sanban_aS5wxE]  [qsyzxxczolsbsktuf5mko9hm8qxwngqdz3jr9eby]  [10c0b533-fd8b-4766-882c-6e35341243d7]  TestRunFinished: event={"test_failure_type":"UnhandledError","test_rerun_name":"Test-0","test_result_at":"2026-01-20T22:46:24.840759900","test_scope":"Suite.org.MFAcademy.eCommerce_01","test_framework_name":"TestNG","test_tags":["Smoke"],"test_started_at":"2026-01-20T22:46:21.764495","platform_index":0,"test_failure":[{"backtrace":["java.lang.NullPointerException: The provided search context cannot be null\r","\tat com.google.common.base.Preconditions.checkNotNull(Preconditions.java:920)\r","\tat io.appium.java_client.pagefactory.AppiumFieldDecorator.requireWebDriverReference(AppiumFieldDecorator.java:129)\r","\tat io.appium.java_client.pagefactory.AppiumFieldDecorator.<init>(AppiumFieldDecorator.java:86)\r","\tat io.appium.java_client.pagefactory.AppiumFieldDecorator.<init>(AppiumFieldDecorator.java:100)\r","\tat org.MFAcademy.PageObject.Android.FormPage.<init>(FormPage.java:26)\r","\tat org.MFAcademy.eCommerce_01.FillForm_ErrorValidation(eCommerce_01.java:41)\r","\tat java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)\r","\tat java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)\r","\tat java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)\r","\tat java.base/java.lang.reflect.Method.invoke(Method.java:568)\r","\tat org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)\r","\tat org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)\r","\tat org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)\r","\tat org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)\r","\tat org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)\r","\tat org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)\r","\tat org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)\r","\tat org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)\r","\tat java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)\r","\tat java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)\r","\tat org.testng.internal.thread.graph.TestNGFutureTask.run(TestNGFutureTask.java:22)\r","\tat java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)\r","\tat java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)\r","\tat java.base/java.lang.Thread.run(Thread.java:840)\r"]}],"test_framework_version":"7.11.0","test_logs":[],"test_scopes":["Suite","org.MFAcademy.eCommerce_01"],"test_code":"public void org.MFAcademy.eCommerce_01.FillForm_ErrorValidation() throws java.lang.InterruptedException","test_id":"Test-0@0","test_uuid":"4f6f79cb-23c8-4a7b-bee6-2c0729661649","test_ended_at":"2026-01-20T22:46:24.843409300","automate_session_name":"Test-00","test_session_name":"org.MFAcademy.eCommerce_01-FillForm_ErrorValidation","custom_metadata":{},"test_failure_reason":"java.lang.NullPointerException: The provided search context cannot be null","test_location":"src\\test\\java\\org\\MFAcademy\\eCommerce_01.java","test_hooks_started":{},"test_file_path":"src\\test\\java\\org\\MFAcademy\\eCommerce_01.java","test_result":"failed","test_hooks_finished":{},"test_meta":{},"isBrowserstackAutomationSession":true,"test_name":"FillForm_ErrorValidation","logs":[]}
+2026-01-20T17:16:24.852Z CLI info [testhub:request-queue-handler]  [sanban_aS5wxE]  [qsyzxxczolsbsktuf5mko9hm8qxwngqdz3jr9eby]  [10c0b533-fd8b-4766-882c-6e35341243d7]  Added the event {
+  event_type: 'TestRunFinished',
+  test_run: {
+    type: 'test',
+    framework: 'TestNG',
+    uuid: '4f6f79cb-23c8-4a7b-bee6-2c0729661649',
+    name: 'FillForm_ErrorValidation',
+    body: {
+      lang: 'java',
+      code: 'public void org.MFAcademy.eCommerce_01.FillForm_ErrorValidation() throws java.lang.InterruptedException'
+    },
+    identifier: 'FillForm_ErrorValidation',
+    scope: 'Suite.org.MFAcademy.eCommerce_01',
+    scopes: [ 'Suite', 'org.MFAcademy.eCommerce_01' ],
+    file_name: 'src\\test\\java\\org\\MFAcademy\\eCommerce_01.java',
+    vc_filepath: '',
+    location: 'src\\test\\java\\org\\MFAcademy\\eCommerce_01.java',
+    meta: {},
+    result: 'failed',
+    duration_in_ms: 3079,
+    started_at: '2026-01-20T17:16:21.764Z',
+    finished_at: '2026-01-20T17:16:24.843Z',
+    failure: [ [Object] ],
+    failure_type: 'UnhandledError',
+    failure_reason: 'java.lang.NullPointerException: The provided search context cannot be null',
+    retry_of: null,
+    custom_metadata: {},
+    tags: [ 'Smoke' ],
+    customRerunParam: { rerun_name: 'Test-0' },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: false,
+      app_automate: true,
+      lts: false
+    }
+  },
+  logs: []
+} to 9740:0
+2026-01-20T17:16:24.853Z CLI warn [TEST REPORTING AND ANALYTICS:java:testng]  [sanban_aS5wxE]  [qsyzxxczolsbsktuf5mko9hm8qxwngqdz3jr9eby]  [10c0b533-fd8b-4766-882c-6e35341243d7]  TestRunFinished: event={"test_failure_type":"UnhandledError","test_rerun_name":"Test-1","test_result_at":"2026-01-20T22:46:24.840759900","test_scope":"Suite.org.MFAcademy.eCommerce_01","test_framework_name":"TestNG","test_tags":["Smoke"],"test_started_at":"2026-01-20T22:46:21.764495","platform_index":0,"test_failure":[{"backtrace":["java.lang.NullPointerException: The provided search context cannot be null\r","\tat com.google.common.base.Preconditions.checkNotNull(Preconditions.java:920)\r","\tat io.appium.java_client.pagefactory.AppiumFieldDecorator.requireWebDriverReference(AppiumFieldDecorator.java:129)\r","\tat io.appium.java_client.pagefactory.AppiumFieldDecorator.<init>(AppiumFieldDecorator.java:86)\r","\tat io.appium.java_client.pagefactory.AppiumFieldDecorator.<init>(AppiumFieldDecorator.java:100)\r","\tat org.MFAcademy.PageObject.Android.FormPage.<init>(FormPage.java:26)\r","\tat org.MFAcademy.eCommerce_01.FillForm_ErrorValidation(eCommerce_01.java:41)\r","\tat java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)\r","\tat java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)\r","\tat java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)\r","\tat java.base/java.lang.reflect.Method.invoke(Method.java:568)\r","\tat org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)\r","\tat org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)\r","\tat org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)\r","\tat org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)\r","\tat org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)\r","\tat org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)\r","\tat org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)\r","\tat org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)\r","\tat java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)\r","\tat java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)\r","\tat org.testng.internal.thread.graph.TestNGFutureTask.run(TestNGFutureTask.java:22)\r","\tat java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)\r","\tat java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)\r","\tat java.base/java.lang.Thread.run(Thread.java:840)\r"]}],"test_framework_version":"7.11.0","test_logs":[],"test_scopes":["Suite","org.MFAcademy.eCommerce_01"],"test_code":"public void org.MFAcademy.eCommerce_01.FillForm_ErrorValidation() throws java.lang.InterruptedException","test_id":"Test-1@1","test_uuid":"4d5cca39-e37b-4569-bbd0-69db83d50fd9","test_ended_at":"2026-01-20T22:46:24.843409300","automate_session_name":"Test-11","test_session_name":"org.MFAcademy.eCommerce_01-FillForm_ErrorValidation","custom_metadata":{},"test_failure_reason":"java.lang.NullPointerException: The provided search context cannot be null","test_location":"src\\test\\java\\org\\MFAcademy\\eCommerce_01.java","test_hooks_started":{},"test_file_path":"src\\test\\java\\org\\MFAcademy\\eCommerce_01.java","test_result":"failed","test_hooks_finished":{},"test_meta":{},"isBrowserstackAutomationSession":true,"test_name":"FillForm_ErrorValidation","logs":[]}
+2026-01-20T17:16:24.854Z CLI info [testhub:request-queue-handler]  [sanban_aS5wxE]  [qsyzxxczolsbsktuf5mko9hm8qxwngqdz3jr9eby]  [10c0b533-fd8b-4766-882c-6e35341243d7]  Added the event {
+  event_type: 'TestRunFinished',
+  test_run: {
+    type: 'test',
+    framework: 'TestNG',
+    uuid: '4d5cca39-e37b-4569-bbd0-69db83d50fd9',
+    name: 'FillForm_ErrorValidation',
+    body: {
+      lang: 'java',
+      code: 'public void org.MFAcademy.eCommerce_01.FillForm_ErrorValidation() throws java.lang.InterruptedException'
+    },
+    identifier: 'FillForm_ErrorValidation',
+    scope: 'Suite.org.MFAcademy.eCommerce_01',
+    scopes: [ 'Suite', 'org.MFAcademy.eCommerce_01' ],
+    file_name: 'src\\test\\java\\org\\MFAcademy\\eCommerce_01.java',
+    vc_filepath: '',
+    location: 'src\\test\\java\\org\\MFAcademy\\eCommerce_01.java',
+    meta: {},
+    result: 'failed',
+    duration_in_ms: 3079,
+    started_at: '2026-01-20T17:16:21.764Z',
+    finished_at: '2026-01-20T17:16:24.843Z',
+    failure: [ [Object] ],
+    failure_type: 'UnhandledError',
+    failure_reason: 'java.lang.NullPointerException: The provided search context cannot be null',
+    retry_of: null,
+    custom_metadata: {},
+    tags: [ 'Smoke' ],
+    customRerunParam: { rerun_name: 'Test-1' },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: false,
+      app_automate: true,
+      lts: false
+    }
+  },
+  logs: []
+} to 9740:0
+2026-01-20T17:16:24.855Z CLI warn [TEST REPORTING AND ANALYTICS:java:testng]  [sanban_aS5wxE]  [qsyzxxczolsbsktuf5mko9hm8qxwngqdz3jr9eby]  [10c0b533-fd8b-4766-882c-6e35341243d7]  TestRunFinished: event={"test_failure_type":"UnhandledError","test_rerun_name":"Test-2","test_result_at":"2026-01-20T22:46:24.840759900","test_scope":"Suite.org.MFAcademy.eCommerce_01","test_framework_name":"TestNG","test_tags":["Smoke"],"test_started_at":"2026-01-20T22:46:21.765527","platform_index":0,"test_failure":[{"backtrace":["java.lang.NullPointerException: The provided search context cannot be null\r","\tat com.google.common.base.Preconditions.checkNotNull(Preconditions.java:920)\r","\tat io.appium.java_client.pagefactory.AppiumFieldDecorator.requireWebDriverReference(AppiumFieldDecorator.java:129)\r","\tat io.appium.java_client.pagefactory.AppiumFieldDecorator.<init>(AppiumFieldDecorator.java:86)\r","\tat io.appium.java_client.pagefactory.AppiumFieldDecorator.<init>(AppiumFieldDecorator.java:100)\r","\tat org.MFAcademy.PageObject.Android.FormPage.<init>(FormPage.java:26)\r","\tat org.MFAcademy.eCommerce_01.FillForm_ErrorValidation(eCommerce_01.java:41)\r","\tat java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)\r","\tat java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)\r","\tat java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)\r","\tat java.base/java.lang.reflect.Method.invoke(Method.java:568)\r","\tat org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)\r","\tat org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)\r","\tat org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)\r","\tat org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)\r","\tat org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)\r","\tat org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)\r","\tat org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)\r","\tat org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)\r","\tat java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)\r","\tat java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)\r","\tat org.testng.internal.thread.graph.TestNGFutureTask.run(TestNGFutureTask.java:22)\r","\tat java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)\r","\tat java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)\r","\tat java.base/java.lang.Thread.run(Thread.java:840)\r"]}],"test_framework_version":"7.11.0","test_logs":[],"test_scopes":["Suite","org.MFAcademy.eCommerce_01"],"test_code":"public void org.MFAcademy.eCommerce_01.FillForm_ErrorValidation() throws java.lang.InterruptedException","test_id":"Test-2@2","test_uuid":"e06cd920-b7e9-4af1-94a2-da2532c16476","test_ended_at":"2026-01-20T22:46:24.843409300","automate_session_name":"Test-22","test_session_name":"org.MFAcademy.eCommerce_01-FillForm_ErrorValidation","custom_metadata":{},"test_failure_reason":"java.lang.NullPointerException: The provided search context cannot be null","test_location":"src\\test\\java\\org\\MFAcademy\\eCommerce_01.java","test_hooks_started":{},"test_file_path":"src\\test\\java\\org\\MFAcademy\\eCommerce_01.java","test_result":"failed","test_hooks_finished":{},"test_meta":{},"isBrowserstackAutomationSession":true,"test_name":"FillForm_ErrorValidation","logs":[]}
+2026-01-20T17:16:24.856Z CLI info [testhub:request-queue-handler]  [sanban_aS5wxE]  [qsyzxxczolsbsktuf5mko9hm8qxwngqdz3jr9eby]  [10c0b533-fd8b-4766-882c-6e35341243d7]  Added the event {
+  event_type: 'TestRunFinished',
+  test_run: {
+    type: 'test',
+    framework: 'TestNG',
+    uuid: 'e06cd920-b7e9-4af1-94a2-da2532c16476',
+    name: 'FillForm_ErrorValidation',
+    body: {
+      lang: 'java',
+      code: 'public void org.MFAcademy.eCommerce_01.FillForm_ErrorValidation() throws java.lang.InterruptedException'
+    },
+    identifier: 'FillForm_ErrorValidation',
+    scope: 'Suite.org.MFAcademy.eCommerce_01',
+    scopes: [ 'Suite', 'org.MFAcademy.eCommerce_01' ],
+    file_name: 'src\\test\\java\\org\\MFAcademy\\eCommerce_01.java',
+    vc_filepath: '',
+    location: 'src\\test\\java\\org\\MFAcademy\\eCommerce_01.java',
+    meta: {},
+    result: 'failed',
+    duration_in_ms: 3078,
+    started_at: '2026-01-20T17:16:21.765Z',
+    finished_at: '2026-01-20T17:16:24.843Z',
+    failure: [ [Object] ],
+    failure_type: 'UnhandledError',
+    failure_reason: 'java.lang.NullPointerException: The provided search context cannot be null',
+    retry_of: null,
+    custom_metadata: {},
+    tags: [ 'Smoke' ],
+    customRerunParam: { rerun_name: 'Test-2' },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: false,
+      app_automate: true,
+      lts: false
+    }
+  },
+  logs: []
+} to 9740:0
+2026-01-20T17:16:25.645Z CLI info  [sanban_aS5wxE]  [qsyzxxczolsbsktuf5mko9hm8qxwngqdz3jr9eby]  [10c0b533-fd8b-4766-882c-6e35341243d7]  [PRODUCTION] Making GET request to https://api.browserstack.com
+2026-01-20T17:16:25.652Z CLI info  [sanban_aS5wxE]  [qsyzxxczolsbsktuf5mko9hm8qxwngqdz3jr9eby]  [10c0b533-fd8b-4766-882c-6e35341243d7]  [PRODUCTION] Making POST request to https://collector-observability.browserstack.com
+2026-01-20T17:16:26.324Z CLI info  [sanban_aS5wxE]  [qsyzxxczolsbsktuf5mko9hm8qxwngqdz3jr9eby]  [10c0b533-fd8b-4766-882c-6e35341243d7]  [PRODUCTION] Making PUT request to https://collector-observability.browserstack.com
+2026-01-20T17:16:27.057Z CLI info [testhub:module]  [sanban_aS5wxE]  [qsyzxxczolsbsktuf5mko9hm8qxwngqdz3jr9eby]  [10c0b533-fd8b-4766-882c-6e35341243d7]  stopBuild: qsyzxxczolsbsktuf5mko9hm8qxwngqdz3jr9eby request={"finished_at":"2026-01-20T17:16:25.647Z","finished_metadata":[],"custom_metadata":{}} response={"data":""}
+2026-01-20T17:16:27.059Z CLI info  [sanban_aS5wxE]  [qsyzxxczolsbsktuf5mko9hm8qxwngqdz3jr9eby]  [10c0b533-fd8b-4766-882c-6e35341243d7]  [PRODUCTION] Making POST request to https://api.browserstack.com
+2026-01-20T17:16:27.432Z CLI info [TEST REPORTING AND ANALYTICS:module]  [sanban_aS5wxE]  [qsyzxxczolsbsktuf5mko9hm8qxwngqdz3jr9eby]  [10c0b533-fd8b-4766-882c-6e35341243d7]  Visit https://automation.browserstack.com/builds/qsyzxxczolsbsktuf5mko9hm8qxwngqdz3jr9eby to view build report, insights, and many more debugging information all at one place!
+2026-01-20T17:19:09.464Z CLI info [main]     Server listening on port: 5400
+2026-01-20T17:19:09.879Z CLI info     Config : {"userName":"[REDACTED]","accessKey":"[REDACTED]","projectName":"BrowserStack Sample","buildName":"browserstack build","buildIdentifier":"#${BUILD_NUMBER}","app":"bs://1016cd2423ead38d02c9e11c901c88bfb8292b40","platforms":[{"deviceName":"Samsung Galaxy S22 Ultra","platformVersion":"12.0","platformName":"android"},{"deviceName":"Samsung Galaxy S21","platformVersion":"11.0","platformName":"android"},{"deviceName":"Google Pixel 6 Pro","platformVersion":"12.0","platformName":"android"}],"parallelsPerPlatform":1,"source":"java:appium-eclipse:v1.0.10","browserstackLocal":true,"debug":false,"networkLogs":false,"consoleLogs":"errors","testObservability":true}
+2026-01-20T17:19:09.889Z CLI info     Should start debug utility: undefined
+2026-01-20T17:19:09.891Z CLI info [testhub:module]  [sanban_aS5wxE]   [3a6d83e6-e15d-466f-bf88-08229a3fb821]  Starting testhub from 10308:0
+2026-01-20T17:19:09.892Z CLI info  [sanban_aS5wxE]   [3a6d83e6-e15d-466f-bf88-08229a3fb821]  [PRODUCTION] Making POST request to https://sdk.browserstack.com
+2026-01-20T17:19:09.893Z CLI info  [sanban_aS5wxE]   [3a6d83e6-e15d-466f-bf88-08229a3fb821]  [PRODUCTION] Making GET request to https://hub.browserstack.com
+2026-01-20T17:19:11.141Z CLI info  [sanban_aS5wxE]   [3a6d83e6-e15d-466f-bf88-08229a3fb821]  [PRODUCTION] Making GET request to https://hub-apse.browserstack.com
+2026-01-20T17:19:11.142Z CLI info  [sanban_aS5wxE]   [3a6d83e6-e15d-466f-bf88-08229a3fb821]  [PRODUCTION] Making GET request to https://hub-aps.browserstack.com
+2026-01-20T17:19:11.142Z CLI info  [sanban_aS5wxE]   [3a6d83e6-e15d-466f-bf88-08229a3fb821]  [PRODUCTION] Making GET request to https://hub-usw.browserstack.com
+2026-01-20T17:19:11.609Z CLI info [testhub:module]  [sanban_aS5wxE]   [3a6d83e6-e15d-466f-bf88-08229a3fb821]  startBuild: response=oamgujgbh0fxztebls5ta6hpxqdk7bizskdiqypg
+2026-01-20T17:19:11.610Z CLI info  [sanban_aS5wxE]  [oamgujgbh0fxztebls5ta6hpxqdk7bizskdiqypg]  [3a6d83e6-e15d-466f-bf88-08229a3fb821]  [PRODUCTION] Making POST request to https://api.browserstack.com
+2026-01-20T17:19:11.951Z CLI info  [sanban_aS5wxE]  [oamgujgbh0fxztebls5ta6hpxqdk7bizskdiqypg]  [3a6d83e6-e15d-466f-bf88-08229a3fb821]  [PRODUCTION] Making GET request to https://api.browserstack.com
+2026-01-20T17:19:12.271Z CLI error  [sanban_aS5wxE]  [oamgujgbh0fxztebls5ta6hpxqdk7bizskdiqypg]  [3a6d83e6-e15d-466f-bf88-08229a3fb821]  error invoking callback for eventName: {}
+2026-01-20T17:19:12.271Z CLI error  [sanban_aS5wxE]  [oamgujgbh0fxztebls5ta6hpxqdk7bizskdiqypg]  [3a6d83e6-e15d-466f-bf88-08229a3fb821]  Error: invalid percyToken=null
+    at C:\snapshot\browserstack-binary\cli\dist\index.js
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-01-20T17:19:17.414Z CLI info [appautomate:service]  [sanban_aS5wxE]  [oamgujgbh0fxztebls5ta6hpxqdk7bizskdiqypg]  [3a6d83e6-e15d-466f-bf88-08229a3fb821]  Using app: bs://1016cd2423ead38d02c9e11c901c88bfb8292b40
+2026-01-20T17:19:23.047Z CLI info [testhub:request-queue-handler]  [sanban_aS5wxE]  [oamgujgbh0fxztebls5ta6hpxqdk7bizskdiqypg]  [3a6d83e6-e15d-466f-bf88-08229a3fb821]  Added the event {
+  event_type: 'TestRunStarted',
+  test_run: {
+    type: 'test',
+    framework: 'TestNG',
+    uuid: '9b5c10d0-1f80-4402-a74f-8dc7542686ff',
+    name: 'FillForm_ErrorValidation',
+    body: {
+      lang: 'java',
+      code: 'public void org.MFAcademy.eCommerce_01.FillForm_ErrorValidation() throws java.lang.InterruptedException'
+    },
+    identifier: 'FillForm_ErrorValidation',
+    scope: 'Suite.org.MFAcademy.eCommerce_01',
+    scopes: [ 'Suite', 'org.MFAcademy.eCommerce_01' ],
+    file_name: 'src\\test\\java\\org\\MFAcademy\\eCommerce_01.java',
+    vc_filepath: '',
+    location: 'src\\test\\java\\org\\MFAcademy\\eCommerce_01.java',
+    meta: {},
+    result: 'pending',
+    duration_in_ms: null,
+    started_at: '2026-01-20T17:19:23.028Z',
+    failure: undefined,
+    failure_type: undefined,
+    failure_reason: undefined,
+    retry_of: null,
+    custom_metadata: {},
+    tags: [ 'Smoke' ],
+    customRerunParam: { rerun_name: 'Test-0' },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: false,
+      app_automate: true,
+      lts: false
+    }
+  },
+  logs: []
+} to 10308:0
+2026-01-20T17:19:23.051Z CLI info [testhub:request-queue-handler]  [sanban_aS5wxE]  [oamgujgbh0fxztebls5ta6hpxqdk7bizskdiqypg]  [3a6d83e6-e15d-466f-bf88-08229a3fb821]  Added the event {
+  event_type: 'TestRunStarted',
+  test_run: {
+    type: 'test',
+    framework: 'TestNG',
+    uuid: '31216507-4af1-470f-8a4d-1f0afb8210c2',
+    name: 'FillForm_ErrorValidation',
+    body: {
+      lang: 'java',
+      code: 'public void org.MFAcademy.eCommerce_01.FillForm_ErrorValidation() throws java.lang.InterruptedException'
+    },
+    identifier: 'FillForm_ErrorValidation',
+    scope: 'Suite.org.MFAcademy.eCommerce_01',
+    scopes: [ 'Suite', 'org.MFAcademy.eCommerce_01' ],
+    file_name: 'src\\test\\java\\org\\MFAcademy\\eCommerce_01.java',
+    vc_filepath: '',
+    location: 'src\\test\\java\\org\\MFAcademy\\eCommerce_01.java',
+    meta: {},
+    result: 'pending',
+    duration_in_ms: null,
+    started_at: '2026-01-20T17:19:23.030Z',
+    failure: undefined,
+    failure_type: undefined,
+    failure_reason: undefined,
+    retry_of: null,
+    custom_metadata: {},
+    tags: [ 'Smoke' ],
+    customRerunParam: { rerun_name: 'Test-2' },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: false,
+      app_automate: true,
+      lts: false
+    }
+  },
+  logs: []
+} to 10308:0
+2026-01-20T17:19:23.053Z CLI info [testhub:request-queue-handler]  [sanban_aS5wxE]  [oamgujgbh0fxztebls5ta6hpxqdk7bizskdiqypg]  [3a6d83e6-e15d-466f-bf88-08229a3fb821]  Added the event {
+  event_type: 'TestRunStarted',
+  test_run: {
+    type: 'test',
+    framework: 'TestNG',
+    uuid: '4308c278-aaa6-4b3d-b50e-e5d48305098a',
+    name: 'FillForm_ErrorValidation',
+    body: {
+      lang: 'java',
+      code: 'public void org.MFAcademy.eCommerce_01.FillForm_ErrorValidation() throws java.lang.InterruptedException'
+    },
+    identifier: 'FillForm_ErrorValidation',
+    scope: 'Suite.org.MFAcademy.eCommerce_01',
+    scopes: [ 'Suite', 'org.MFAcademy.eCommerce_01' ],
+    file_name: 'src\\test\\java\\org\\MFAcademy\\eCommerce_01.java',
+    vc_filepath: '',
+    location: 'src\\test\\java\\org\\MFAcademy\\eCommerce_01.java',
+    meta: {},
+    result: 'pending',
+    duration_in_ms: null,
+    started_at: '2026-01-20T17:19:23.025Z',
+    failure: undefined,
+    failure_type: undefined,
+    failure_reason: undefined,
+    retry_of: null,
+    custom_metadata: {},
+    tags: [ 'Smoke' ],
+    customRerunParam: { rerun_name: 'Test-1' },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: false,
+      app_automate: true,
+      lts: false
+    }
+  },
+  logs: []
+} to 10308:0
+2026-01-20T17:19:23.655Z CLI info [testhub:request-queue-handler]  [sanban_aS5wxE]  [oamgujgbh0fxztebls5ta6hpxqdk7bizskdiqypg]  [3a6d83e6-e15d-466f-bf88-08229a3fb821]  Processing batch event [
+  {
+    event_type: 'TestRunStarted',
+    test_run: {
+      type: 'test',
+      framework: 'TestNG',
+      uuid: '9b5c10d0-1f80-4402-a74f-8dc7542686ff',
+      name: 'FillForm_ErrorValidation',
+      body: [Object],
+      identifier: 'FillForm_ErrorValidation',
+      scope: 'Suite.org.MFAcademy.eCommerce_01',
+      scopes: [Array],
+      file_name: 'src\\test\\java\\org\\MFAcademy\\eCommerce_01.java',
+      vc_filepath: '',
+      location: 'src\\test\\java\\org\\MFAcademy\\eCommerce_01.java',
+      meta: {},
+      result: 'pending',
+      duration_in_ms: null,
+      started_at: '2026-01-20T17:19:23.028Z',
+      failure: undefined,
+      failure_type: undefined,
+      failure_reason: undefined,
+      retry_of: null,
+      custom_metadata: {},
+      tags: [Array],
+      customRerunParam: [Object],
+      hooks: [],
+      product_map: [Object]
+    },
+    logs: []
+  },
+  {
+    event_type: 'TestRunStarted',
+    test_run: {
+      type: 'test',
+      framework: 'TestNG',
+      uuid: '31216507-4af1-470f-8a4d-1f0afb8210c2',
+      name: 'FillForm_ErrorValidation',
+      body: [Object],
+      identifier: 'FillForm_ErrorValidation',
+      scope: 'Suite.org.MFAcademy.eCommerce_01',
+      scopes: [Array],
+      file_name: 'src\\test\\java\\org\\MFAcademy\\eCommerce_01.java',
+      vc_filepath: '',
+      location: 'src\\test\\java\\org\\MFAcademy\\eCommerce_01.java',
+      meta: {},
+      result: 'pending',
+      duration_in_ms: null,
+      started_at: '2026-01-20T17:19:23.030Z',
+      failure: undefined,
+      failure_type: undefined,
+      failure_reason: undefined,
+      retry_of: null,
+      custom_metadata: {},
+      tags: [Array],
+      customRerunParam: [Object],
+      hooks: [],
+      product_map: [Object]
+    },
+    logs: []
+  },
+  {
+    event_type: 'TestRunStarted',
+    test_run: {
+      type: 'test',
+      framework: 'TestNG',
+      uuid: '4308c278-aaa6-4b3d-b50e-e5d48305098a',
+      name: 'FillForm_ErrorValidation',
+      body: [Object],
+      identifier: 'FillForm_ErrorValidation',
+      scope: 'Suite.org.MFAcademy.eCommerce_01',
+      scopes: [Array],
+      file_name: 'src\\test\\java\\org\\MFAcademy\\eCommerce_01.java',
+      vc_filepath: '',
+      location: 'src\\test\\java\\org\\MFAcademy\\eCommerce_01.java',
+      meta: {},
+      result: 'pending',
+      duration_in_ms: null,
+      started_at: '2026-01-20T17:19:23.025Z',
+      failure: undefined,
+      failure_type: undefined,
+      failure_reason: undefined,
+      retry_of: null,
+      custom_metadata: {},
+      tags: [Array],
+      customRerunParam: [Object],
+      hooks: [],
+      product_map: [Object]
+    },
+    logs: []
+  }
+] to 10308:0
+2026-01-20T17:19:23.657Z CLI info  [sanban_aS5wxE]  [oamgujgbh0fxztebls5ta6hpxqdk7bizskdiqypg]  [3a6d83e6-e15d-466f-bf88-08229a3fb821]  [PRODUCTION] Making POST request to https://collector-observability.browserstack.com
+2026-01-20T17:19:26.083Z CLI warn [TEST REPORTING AND ANALYTICS:java:testng]  [sanban_aS5wxE]  [oamgujgbh0fxztebls5ta6hpxqdk7bizskdiqypg]  [3a6d83e6-e15d-466f-bf88-08229a3fb821]  TestRunFinished: event={"test_failure_type":"UnhandledError","test_rerun_name":"Test-0","test_result_at":"2026-01-20T22:49:26.076258600","test_scope":"Suite.org.MFAcademy.eCommerce_01","test_framework_name":"TestNG","test_tags":["Smoke"],"test_started_at":"2026-01-20T22:49:23.028745200","platform_index":0,"test_failure":[{"backtrace":["java.lang.NullPointerException: The provided search context cannot be null\r","\tat com.google.common.base.Preconditions.checkNotNull(Preconditions.java:920)\r","\tat io.appium.java_client.pagefactory.AppiumFieldDecorator.requireWebDriverReference(AppiumFieldDecorator.java:129)\r","\tat io.appium.java_client.pagefactory.AppiumFieldDecorator.<init>(AppiumFieldDecorator.java:86)\r","\tat io.appium.java_client.pagefactory.AppiumFieldDecorator.<init>(AppiumFieldDecorator.java:100)\r","\tat org.MFAcademy.PageObject.Android.FormPage.<init>(FormPage.java:26)\r","\tat org.MFAcademy.eCommerce_01.FillForm_ErrorValidation(eCommerce_01.java:41)\r","\tat java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)\r","\tat java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)\r","\tat java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)\r","\tat java.base/java.lang.reflect.Method.invoke(Method.java:568)\r","\tat org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)\r","\tat org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)\r","\tat org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)\r","\tat org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)\r","\tat org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)\r","\tat org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)\r","\tat org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)\r","\tat org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)\r","\tat java.base/java.util.ArrayList.forEach(ArrayList.java:1511)\r","\tat org.testng.TestRunner.privateRun(TestRunner.java:741)\r","\tat org.testng.TestRunner.run(TestRunner.java:616)\r","\tat org.testng.SuiteRunner.runTest(SuiteRunner.java:421)\r","\tat org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)\r","\tat org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)\r","\tat java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)\r","\tat java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)\r","\tat java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)\r","\tat java.base/java.lang.Thread.run(Thread.java:840)\r"]}],"test_framework_version":"7.11.0","test_logs":[],"test_scopes":["Suite","org.MFAcademy.eCommerce_01"],"test_code":"public void org.MFAcademy.eCommerce_01.FillForm_ErrorValidation() throws java.lang.InterruptedException","test_id":"Test-0@0","test_uuid":"9b5c10d0-1f80-4402-a74f-8dc7542686ff","test_ended_at":"2026-01-20T22:49:26.077663800","automate_session_name":"Test-00","test_session_name":"org.MFAcademy.eCommerce_01-FillForm_ErrorValidation","custom_metadata":{},"test_failure_reason":"java.lang.NullPointerException: The provided search context cannot be null","test_location":"src\\test\\java\\org\\MFAcademy\\eCommerce_01.java","test_hooks_started":{},"test_file_path":"src\\test\\java\\org\\MFAcademy\\eCommerce_01.java","test_result":"failed","test_hooks_finished":{},"test_meta":{},"isBrowserstackAutomationSession":true,"test_name":"FillForm_ErrorValidation","logs":[]}
+2026-01-20T17:19:26.084Z CLI info [testhub:request-queue-handler]  [sanban_aS5wxE]  [oamgujgbh0fxztebls5ta6hpxqdk7bizskdiqypg]  [3a6d83e6-e15d-466f-bf88-08229a3fb821]  Added the event {
+  event_type: 'TestRunFinished',
+  test_run: {
+    type: 'test',
+    framework: 'TestNG',
+    uuid: '9b5c10d0-1f80-4402-a74f-8dc7542686ff',
+    name: 'FillForm_ErrorValidation',
+    body: {
+      lang: 'java',
+      code: 'public void org.MFAcademy.eCommerce_01.FillForm_ErrorValidation() throws java.lang.InterruptedException'
+    },
+    identifier: 'FillForm_ErrorValidation',
+    scope: 'Suite.org.MFAcademy.eCommerce_01',
+    scopes: [ 'Suite', 'org.MFAcademy.eCommerce_01' ],
+    file_name: 'src\\test\\java\\org\\MFAcademy\\eCommerce_01.java',
+    vc_filepath: '',
+    location: 'src\\test\\java\\org\\MFAcademy\\eCommerce_01.java',
+    meta: {},
+    result: 'failed',
+    duration_in_ms: 3049,
+    started_at: '2026-01-20T17:19:23.028Z',
+    finished_at: '2026-01-20T17:19:26.077Z',
+    failure: [ [Object] ],
+    failure_type: 'UnhandledError',
+    failure_reason: 'java.lang.NullPointerException: The provided search context cannot be null',
+    retry_of: null,
+    custom_metadata: {},
+    tags: [ 'Smoke' ],
+    customRerunParam: { rerun_name: 'Test-0' },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: false,
+      app_automate: true,
+      lts: false
+    }
+  },
+  logs: []
+} to 10308:0
+2026-01-20T17:19:26.085Z CLI warn [TEST REPORTING AND ANALYTICS:java:testng]  [sanban_aS5wxE]  [oamgujgbh0fxztebls5ta6hpxqdk7bizskdiqypg]  [3a6d83e6-e15d-466f-bf88-08229a3fb821]  TestRunFinished: event={"test_failure_type":"UnhandledError","test_rerun_name":"Test-1","test_result_at":"2026-01-20T22:49:26.076258600","test_scope":"Suite.org.MFAcademy.eCommerce_01","test_framework_name":"TestNG","test_tags":["Smoke"],"test_started_at":"2026-01-20T22:49:23.025489","platform_index":0,"test_failure":[{"backtrace":["java.lang.NullPointerException: The provided search context cannot be null\r","\tat com.google.common.base.Preconditions.checkNotNull(Preconditions.java:920)\r","\tat io.appium.java_client.pagefactory.AppiumFieldDecorator.requireWebDriverReference(AppiumFieldDecorator.java:129)\r","\tat io.appium.java_client.pagefactory.AppiumFieldDecorator.<init>(AppiumFieldDecorator.java:86)\r","\tat io.appium.java_client.pagefactory.AppiumFieldDecorator.<init>(AppiumFieldDecorator.java:100)\r","\tat org.MFAcademy.PageObject.Android.FormPage.<init>(FormPage.java:26)\r","\tat org.MFAcademy.eCommerce_01.FillForm_ErrorValidation(eCommerce_01.java:41)\r","\tat java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)\r","\tat java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)\r","\tat java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)\r","\tat java.base/java.lang.reflect.Method.invoke(Method.java:568)\r","\tat org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)\r","\tat org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)\r","\tat org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)\r","\tat org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)\r","\tat org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)\r","\tat org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)\r","\tat org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)\r","\tat org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)\r","\tat java.base/java.util.ArrayList.forEach(ArrayList.java:1511)\r","\tat org.testng.TestRunner.privateRun(TestRunner.java:741)\r","\tat org.testng.TestRunner.run(TestRunner.java:616)\r","\tat org.testng.SuiteRunner.runTest(SuiteRunner.java:421)\r","\tat org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)\r","\tat org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)\r","\tat java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)\r","\tat java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)\r","\tat java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)\r","\tat java.base/java.lang.Thread.run(Thread.java:840)\r"]}],"test_framework_version":"7.11.0","test_logs":[],"test_scopes":["Suite","org.MFAcademy.eCommerce_01"],"test_code":"public void org.MFAcademy.eCommerce_01.FillForm_ErrorValidation() throws java.lang.InterruptedException","test_id":"Test-1@1","test_uuid":"4308c278-aaa6-4b3d-b50e-e5d48305098a","test_ended_at":"2026-01-20T22:49:26.077663800","automate_session_name":"Test-11","test_session_name":"org.MFAcademy.eCommerce_01-FillForm_ErrorValidation","custom_metadata":{},"test_failure_reason":"java.lang.NullPointerException: The provided search context cannot be null","test_location":"src\\test\\java\\org\\MFAcademy\\eCommerce_01.java","test_hooks_started":{},"test_file_path":"src\\test\\java\\org\\MFAcademy\\eCommerce_01.java","test_result":"failed","test_hooks_finished":{},"test_meta":{},"isBrowserstackAutomationSession":true,"test_name":"FillForm_ErrorValidation","logs":[]}
+2026-01-20T17:19:26.085Z CLI info [testhub:request-queue-handler]  [sanban_aS5wxE]  [oamgujgbh0fxztebls5ta6hpxqdk7bizskdiqypg]  [3a6d83e6-e15d-466f-bf88-08229a3fb821]  Added the event {
+  event_type: 'TestRunFinished',
+  test_run: {
+    type: 'test',
+    framework: 'TestNG',
+    uuid: '4308c278-aaa6-4b3d-b50e-e5d48305098a',
+    name: 'FillForm_ErrorValidation',
+    body: {
+      lang: 'java',
+      code: 'public void org.MFAcademy.eCommerce_01.FillForm_ErrorValidation() throws java.lang.InterruptedException'
+    },
+    identifier: 'FillForm_ErrorValidation',
+    scope: 'Suite.org.MFAcademy.eCommerce_01',
+    scopes: [ 'Suite', 'org.MFAcademy.eCommerce_01' ],
+    file_name: 'src\\test\\java\\org\\MFAcademy\\eCommerce_01.java',
+    vc_filepath: '',
+    location: 'src\\test\\java\\org\\MFAcademy\\eCommerce_01.java',
+    meta: {},
+    result: 'failed',
+    duration_in_ms: 3052,
+    started_at: '2026-01-20T17:19:23.025Z',
+    finished_at: '2026-01-20T17:19:26.077Z',
+    failure: [ [Object] ],
+    failure_type: 'UnhandledError',
+    failure_reason: 'java.lang.NullPointerException: The provided search context cannot be null',
+    retry_of: null,
+    custom_metadata: {},
+    tags: [ 'Smoke' ],
+    customRerunParam: { rerun_name: 'Test-1' },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: false,
+      app_automate: true,
+      lts: false
+    }
+  },
+  logs: []
+} to 10308:0
+2026-01-20T17:19:26.086Z CLI warn [TEST REPORTING AND ANALYTICS:java:testng]  [sanban_aS5wxE]  [oamgujgbh0fxztebls5ta6hpxqdk7bizskdiqypg]  [3a6d83e6-e15d-466f-bf88-08229a3fb821]  TestRunFinished: event={"test_failure_type":"UnhandledError","test_rerun_name":"Test-2","test_result_at":"2026-01-20T22:49:26.076258600","test_scope":"Suite.org.MFAcademy.eCommerce_01","test_framework_name":"TestNG","test_tags":["Smoke"],"test_started_at":"2026-01-20T22:49:23.030003400","platform_index":0,"test_failure":[{"backtrace":["java.lang.NullPointerException: The provided search context cannot be null\r","\tat com.google.common.base.Preconditions.checkNotNull(Preconditions.java:920)\r","\tat io.appium.java_client.pagefactory.AppiumFieldDecorator.requireWebDriverReference(AppiumFieldDecorator.java:129)\r","\tat io.appium.java_client.pagefactory.AppiumFieldDecorator.<init>(AppiumFieldDecorator.java:86)\r","\tat io.appium.java_client.pagefactory.AppiumFieldDecorator.<init>(AppiumFieldDecorator.java:100)\r","\tat org.MFAcademy.PageObject.Android.FormPage.<init>(FormPage.java:26)\r","\tat org.MFAcademy.eCommerce_01.FillForm_ErrorValidation(eCommerce_01.java:41)\r","\tat java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)\r","\tat java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)\r","\tat java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)\r","\tat java.base/java.lang.reflect.Method.invoke(Method.java:568)\r","\tat org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)\r","\tat org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)\r","\tat org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)\r","\tat org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)\r","\tat org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)\r","\tat org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)\r","\tat org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)\r","\tat org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)\r","\tat java.base/java.util.ArrayList.forEach(ArrayList.java:1511)\r","\tat org.testng.TestRunner.privateRun(TestRunner.java:741)\r","\tat org.testng.TestRunner.run(TestRunner.java:616)\r","\tat org.testng.SuiteRunner.runTest(SuiteRunner.java:421)\r","\tat org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)\r","\tat org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)\r","\tat java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)\r","\tat java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)\r","\tat java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)\r","\tat java.base/java.lang.Thread.run(Thread.java:840)\r"]}],"test_framework_version":"7.11.0","test_logs":[],"test_scopes":["Suite","org.MFAcademy.eCommerce_01"],"test_code":"public void org.MFAcademy.eCommerce_01.FillForm_ErrorValidation() throws java.lang.InterruptedException","test_id":"Test-2@2","test_uuid":"31216507-4af1-470f-8a4d-1f0afb8210c2","test_ended_at":"2026-01-20T22:49:26.078899200","automate_session_name":"Test-22","test_session_name":"org.MFAcademy.eCommerce_01-FillForm_ErrorValidation","custom_metadata":{},"test_failure_reason":"java.lang.NullPointerException: The provided search context cannot be null","test_location":"src\\test\\java\\org\\MFAcademy\\eCommerce_01.java","test_hooks_started":{},"test_file_path":"src\\test\\java\\org\\MFAcademy\\eCommerce_01.java","test_result":"failed","test_hooks_finished":{},"test_meta":{},"isBrowserstackAutomationSession":true,"test_name":"FillForm_ErrorValidation","logs":[]}
+2026-01-20T17:19:26.087Z CLI info [testhub:request-queue-handler]  [sanban_aS5wxE]  [oamgujgbh0fxztebls5ta6hpxqdk7bizskdiqypg]  [3a6d83e6-e15d-466f-bf88-08229a3fb821]  Added the event {
+  event_type: 'TestRunFinished',
+  test_run: {
+    type: 'test',
+    framework: 'TestNG',
+    uuid: '31216507-4af1-470f-8a4d-1f0afb8210c2',
+    name: 'FillForm_ErrorValidation',
+    body: {
+      lang: 'java',
+      code: 'public void org.MFAcademy.eCommerce_01.FillForm_ErrorValidation() throws java.lang.InterruptedException'
+    },
+    identifier: 'FillForm_ErrorValidation',
+    scope: 'Suite.org.MFAcademy.eCommerce_01',
+    scopes: [ 'Suite', 'org.MFAcademy.eCommerce_01' ],
+    file_name: 'src\\test\\java\\org\\MFAcademy\\eCommerce_01.java',
+    vc_filepath: '',
+    location: 'src\\test\\java\\org\\MFAcademy\\eCommerce_01.java',
+    meta: {},
+    result: 'failed',
+    duration_in_ms: 3048,
+    started_at: '2026-01-20T17:19:23.030Z',
+    finished_at: '2026-01-20T17:19:26.078Z',
+    failure: [ [Object] ],
+    failure_type: 'UnhandledError',
+    failure_reason: 'java.lang.NullPointerException: The provided search context cannot be null',
+    retry_of: null,
+    custom_metadata: {},
+    tags: [ 'Smoke' ],
+    customRerunParam: { rerun_name: 'Test-2' },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: false,
+      app_automate: true,
+      lts: false
+    }
+  },
+  logs: []
+} to 10308:0
+2026-01-20T17:19:27.548Z CLI info  [sanban_aS5wxE]  [oamgujgbh0fxztebls5ta6hpxqdk7bizskdiqypg]  [3a6d83e6-e15d-466f-bf88-08229a3fb821]  [PRODUCTION] Making GET request to https://api.browserstack.com
+2026-01-20T17:19:27.553Z CLI info  [sanban_aS5wxE]  [oamgujgbh0fxztebls5ta6hpxqdk7bizskdiqypg]  [3a6d83e6-e15d-466f-bf88-08229a3fb821]  [PRODUCTION] Making POST request to https://collector-observability.browserstack.com
+2026-01-20T17:19:28.326Z CLI info  [sanban_aS5wxE]  [oamgujgbh0fxztebls5ta6hpxqdk7bizskdiqypg]  [3a6d83e6-e15d-466f-bf88-08229a3fb821]  [PRODUCTION] Making PUT request to https://collector-observability.browserstack.com
+2026-01-20T17:19:29.077Z CLI info [testhub:module]  [sanban_aS5wxE]  [oamgujgbh0fxztebls5ta6hpxqdk7bizskdiqypg]  [3a6d83e6-e15d-466f-bf88-08229a3fb821]  stopBuild: oamgujgbh0fxztebls5ta6hpxqdk7bizskdiqypg request={"finished_at":"2026-01-20T17:19:27.550Z","finished_metadata":[],"custom_metadata":{}} response={"data":""}
+2026-01-20T17:19:29.078Z CLI info  [sanban_aS5wxE]  [oamgujgbh0fxztebls5ta6hpxqdk7bizskdiqypg]  [3a6d83e6-e15d-466f-bf88-08229a3fb821]  [PRODUCTION] Making POST request to https://api.browserstack.com
+2026-01-20T17:19:29.418Z CLI info [TEST REPORTING AND ANALYTICS:module]  [sanban_aS5wxE]  [oamgujgbh0fxztebls5ta6hpxqdk7bizskdiqypg]  [3a6d83e6-e15d-466f-bf88-08229a3fb821]  Visit https://automation.browserstack.com/builds/oamgujgbh0fxztebls5ta6hpxqdk7bizskdiqypg to view build report, insights, and many more debugging information all at one place!
